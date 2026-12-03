@@ -80,25 +80,39 @@
       </div>
       <div class="korak">
         <h3>Izveštaj i Plan rasta</h3>
-        <p>Dobijaš mapu u bojama, jedno usko grlo koje drži sve ostale, tri prioriteta za 6 do 9 meseci i prve korake za narednih 30 dana.</p>
+        <p>Dobijaš mapu u bojama, tačnu isplativost svake usluge, jedno usko grlo koje drži sve ostale, tri prioriteta za 6 do 9 meseci i prve korake za narednih 30 dana.</p>
       </div>
     </div>
   </div>
 </section>
 
+<style>
+.mu-vid{position:relative;margin-top:16px;max-width:260px}
+.mu-vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
+.mu-plej{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;padding:0;border:0;background:none;cursor:pointer;filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
+.mu-plej svg{width:100%;height:100%;display:block}.mu-vid.igra .mu-plej{display:none}
+.mu-citat{margin:16px 0 0;font-style:italic;color:var(--tekst-2);line-height:1.55}
+.mu-citat cite{display:block;margin-top:8px;font-style:normal;font-weight:700;color:var(--tekst);font-size:.92rem}
+.isplativost-okvir{margin-top:26px;background:var(--krem);border-left:4px solid var(--narandzasta);border-radius:12px;padding:20px 24px}
+.isplativost-okvir strong{display:block;font-size:1.15rem;margin-bottom:6px}
+.isplativost-okvir p{margin:0;color:var(--tekst-2)}
+</style>
 <section class="sekcija" id="sta-dobijas">
   <div class="kontejner split">
     <div>
       <span class="nadnaslov">Šta dobijaš</span>
-      <h2>Plan koji možeš da sprovedeš i bez mene</h2>
+      <h2>Plan rasta sa brojkama za tvoj biznis</h2>
       <ul class="lista">
         <li>Mapu celog toka posla: marketing, upit, prodaja, uvođenje klijenta, isporuka, primopredaje, završetak, preporuka</li>
         <li>Merenje: koliko traje svaki korak i koliko posao čeka između koraka</li>
+        <li><strong>Tačnu isplativost svake usluge</strong>, ako imaš više vrsta usluga: koliko svaka od njih stvarno donosi</li>
+        <li>Koja usluga ti trenutno donosi najviše novca i na koju treba da se fokusiraš</li>
         <li>Jedno usko grlo, sa objašnjenjem zašto baš ono</li>
         <li>Tri prioriteta za narednih 6 do 9 meseci, po poslovnom efektu</li>
         <li>Spisak onoga što sada ne radiš, da tim ne radi deset stvari odjednom</li>
         <li>Prve korake za narednih 30 dana i kako ćeš znati da rade</li>
       </ul>
+      <div class="isplativost-okvir"><strong>Na koju uslugu da se fokusiraš?</strong><p>Ako radiš više vrsta usluga, za svaku posebno računamo tačnu isplativost. Tako vidiš koja ti trenutno donosi najviše novca, a koja troši vreme tima a malo vraća. Plan rasta se onda gradi oko usluge na koju vredi da se fokusiraš.</p></div>
     </div>
     <div><figure class="klip uspravan"><video controls preload="none" playsinline poster="video/floumate-radionica.jpg?v=1793816320"><source src="video/floumate-radionica.mp4?v=1794349691" type="video/mp4"></video><figcaption><strong>Radionica sa Floumate timom</strong>Od ulaska u prostoriju do Dušanove računice posle: kako izgleda dan mapiranja.</figcaption></figure></div>
   </div>
@@ -125,11 +139,13 @@
     <div class="mreza tri" style="margin-top:36px">
       <div class="kartica rezultat">
         <div class="naslov-brojka">Odustao od zapošljavanja, primio dva klijenta</div>
-        <p>Dušan iz Floumate-a je posle radionice sam sproveo promene. Računao je da bi ga novi čovek koštao 6.000 € za četiri meseca. Umesto toga je sredio tok i primio dva nova klijenta sa istim timom.</p>
+        <p>Dušan iz Floumate-a je posle radionice krenuo od prioriteta iz plana. Računao je da bi ga novi čovek koštao 6.000 € za četiri meseca. Umesto toga je sredio tok i primio dva nova klijenta sa istim timom.</p>
       </div>
       <div class="kartica rezultat">
         <div class="naslov-brojka">Dupli zadaci i šta ide automatski</div>
         <p>Kod Otvori LLC je jedna radionica pokazala zadatke koje tim radi dvaput i korake koji mogu da idu sami. Klijenti sada čekaju kraće.</p>
+        <div class="mu-vid"><video controls preload="none" playsinline poster="video/aleksandar-otvori.jpg?v=1793870295"><source src="video/aleksandar-otvori.mp4?v=1794349691" type="video/mp4"></video><button class="mu-plej" type="button" aria-label="Pusti video"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#E36B2F"/><path d="M32 24l26 16-26 16z" fill="#fff"/></svg></button></div>
+        <blockquote class="mu-citat">„Toliko stvari nam se raščistilo na jednoj radionici: koliko taskova radimo duplo, koliko nismo automatizovali, a mogli smo, i koliko brže možemo da isporučimo naše usluge.”<cite>Aleksandar Vasić, vlasnik, Otvori LLC</cite></blockquote>
       </div>
       <div class="kartica rezultat">
         <div class="naslov-brojka">Moja firma: 31 dan isporuke</div>
@@ -181,7 +197,7 @@
       <div class="ikona"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
       <div>
         <h3>Radionica ti se ne naplaćuje dvaput</h3>
-        <p>Ako posle Mape uskih grla nastaviš u <a href="operativni-sistem-rasta.html">Operativni sistem rasta</a>, iznos radionice se odbija od prvog meseca programa. Ako ne nastaviš, plan ostaje tvoj i možeš da ga sprovedeš sam.</p>
+        <p>Ako posle Mape uskih grla nastaviš u <a href="operativni-sistem-rasta.html">Operativni sistem rasta</a>, iznos radionice se odbija od prvog meseca programa. Ako ne nastaviš, izveštaj i Plan rasta ostaju tvoji.</p>
       </div>
     </div>
   </div>
@@ -221,6 +237,9 @@
   s.addEventListener('click', function(e){ if(e.target===s || e.target.classList.contains('svetlo-okvir')) zatvori(); });
   document.addEventListener('keydown', function(e){ if(e.key==='Escape' && !s.hidden) zatvori(); });
 })();
+</script>
+<script>
+(function(){document.querySelectorAll(".mu-vid").forEach(function(w){var v=w.querySelector("video"),b=w.querySelector(".mu-plej");b.addEventListener("click",function(){v.play();});v.addEventListener("play",function(){w.classList.add("igra");});v.addEventListener("pause",function(){w.classList.remove("igra");});v.addEventListener("ended",function(){w.classList.remove("igra");});});})();
 </script>
 
 </main>
