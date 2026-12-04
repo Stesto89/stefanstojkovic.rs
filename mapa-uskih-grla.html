@@ -88,6 +88,10 @@
 </section>
 
 <style>
+.mu-primeri{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.mu-kolona{display:flex;flex-direction:column;gap:24px}
+.mu-primeri .kartica{margin:0}
+@media (max-width:720px){.mu-primeri{grid-template-columns:1fr}}
 .mu-vid{position:relative;margin-top:16px;max-width:260px}
 .mu-vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
 .mu-plej{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;padding:0;border:0;background:none;cursor:pointer;filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
@@ -154,20 +158,22 @@
   <div class="kontejner">
     <span class="nadnaslov">Šta se dešava posle radionice</span>
     <h2>Primeri iz prakse</h2>
-    <div class="mreza tri" style="margin-top:36px">
-      <div class="kartica rezultat">
-        <div class="naslov-brojka">Odustao od zapošljavanja, primio dva klijenta</div>
-        <p>Dušan iz Floumate-a je posle radionice krenuo od prioriteta iz plana. Računao je da bi ga novi čovek koštao 6.000 € za četiri meseca. Umesto toga je sredio tok i primio dva nova klijenta sa istim timom.</p>
+    <div class="mu-primeri" style="margin-top:36px">
+      <div class="mu-kolona">
+        <div class="kartica rezultat">
+          <div class="naslov-brojka">Odustao od zapošljavanja, primio dva klijenta</div>
+          <p>Dušan iz Floumate-a je posle radionice krenuo od prioriteta iz plana. Računao je da bi ga novi čovek koštao 6.000 € za četiri meseca. Umesto toga je sredio tok i primio dva nova klijenta sa istim timom.</p>
+        </div>
+        <div class="kartica rezultat">
+          <div class="naslov-brojka">Moja firma: 31 dan isporuke</div>
+          <p>Kad sam mapirao sopstveni posao, video sam da izveštaj čeka samo mene. Posle čeklista, šablona i obuke još jedne osobe za pregled, kapacitet je porastao sa dve i po na pet radionica mesečno.</p>
+        </div>
       </div>
       <div class="kartica rezultat">
         <div class="naslov-brojka">Dupli zadaci i šta ide automatski</div>
         <p>Kod Otvori LLC je jedna radionica pokazala zadatke koje tim radi dvaput i korake koji mogu da idu sami. Klijenti sada čekaju kraće.</p>
         <div class="mu-vid"><video controls preload="none" playsinline poster="video/aleksandar-otvori.jpg?v=1793870295"><source src="video/aleksandar-otvori.mp4?v=1794349691" type="video/mp4"></video><button class="mu-plej" type="button" aria-label="Pusti video"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#E36B2F"/><path d="M32 24l26 16-26 16z" fill="#fff"/></svg></button></div>
         <blockquote class="mu-citat">„Toliko stvari nam se raščistilo na jednoj radionici: koliko taskova radimo duplo, koliko nismo automatizovali, a mogli smo, i koliko brže možemo da isporučimo naše usluge.”<cite>Aleksandar Vasić, vlasnik, Otvori LLC</cite></blockquote>
-      </div>
-      <div class="kartica rezultat">
-        <div class="naslov-brojka">Moja firma: 31 dan isporuke</div>
-        <p>Kad sam mapirao sopstveni posao, video sam da izveštaj čeka samo mene. Posle čeklista, šablona i obuke još jedne osobe za pregled, kapacitet je porastao sa dve i po na pet radionica mesečno.</p>
       </div>
     </div>
   </div>
