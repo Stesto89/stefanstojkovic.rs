@@ -558,3 +558,6 @@ p { margin: 0 0 1em; }
 .kl-ljudi b { font-weight: 800; }
 .kl-ljudi span { color: var(--tekst-2); margin-left: 6px; }
 @media (max-width: 640px) { .kl-firme li { flex-basis: calc(50% - 7px); } .kl-logo { height: 74px; } }
+
+.clanak .clanak-slika { margin: 32px 0; }
+.clanak .clanak-slika img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
