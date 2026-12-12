@@ -102,6 +102,20 @@ const CONFIG = {
     { src: "img/dokazi/poruka-5-odusevljena.jpg", alt: "Poruka klijentkinje: baš sam oduševljena", person: "Zerina Zinger" }          // dokazi/poruka-5-odusevljena.jpg
   ],
   NON_ICP: [0, 1],
+  // Sledeći resurs posle prvog videa (TY stranica, stranica rezultata i PDF). Redom: prvo objašnjenje, pa stranica sa pozivom.
+  RESOURCES: {
+    los: {url:"https://stefanstojkovic.rs/licni-operativni-sistem", t:"Lični operativni sistem: šta je sve moguće kad se posao organizuje", m:5,
+      d:"Kako na svom nivou i na nivou tima vraćam oko 112 sati mesečno: prvo jasan tok posla, pa tek onda tehnologija. Za svaki deo kažem i kada ti treba, a kada ne."},
+    kap: {url:"https://stefanstojkovic.rs/kapacitet", t:"Kako da primiš više klijenata sa istim timom", m:6,
+      d:"Kako da nađeš jedno mesto gde posao čeka i zašto je dovoljno da središ samo njega, bez zapošljavanja. Uz to priče vlasnika koji su to uradili."}
+  },
+  // faza -> segment (solo / small / large / sve) -> resursi redom
+  NEXT_RES: {
+    2: {sve:["los"]},
+    3: {solo:["los"], sve:["los","kap"]},
+    4: {sve:["kap","los"]},
+    5: {sve:["kap"]}
+  },
   PLAN_URLS: { 0: "https://assets.cdn.filesafe.space/KTJnvclSqVShSkKRvUTz/media/6ae3b655ce53a65ab289fe92.pdf", 1: "https://assets.cdn.filesafe.space/KTJnvclSqVShSkKRvUTz/media/6ae3b655ee413271cfd9fe8c.pdf" },
   // "light" ili "dark"; neka se poklapa sa pozadinom sekcija na GHL stranici.
   THEME: "light"
@@ -472,6 +486,10 @@ function resultFor(p){
   r.acts = base.acts.map((a,i)=> (v.acts && v.acts[i]) || a);
   return r;
 }
+function nextRes(p){
+  const m = CONFIG.NEXT_RES[p]; if (!m) return [];
+  return (m[seg()] || m.sve || []).map(k=>Object.assign({key:k}, CONFIG.RESOURCES[k]));
+}
 function isIskra(){ return answers.g1a!=null && GATES[0].qs[0].o[answers.g1a].iskra; }
 
 function gateScore(g){
@@ -686,6 +704,7 @@ function renderResult(){
   const vtitle = CONFIG.MAIN_VIDEO_ID ? "Video" : V[main[0]].t;
   if (CONFIG.NON_ICP.includes(phase)){ renderPlanDownload(phase); return; }
   const P = CONFIG.PROGRAMS[seg()==="solo" ? "solo" : "team"];
+  const NEXT = nextRes(phase);
   // Dokazi prema fazi: najviše 3 video testimonijala, pisane preporuke bez ljudi koji već imaju video
   const inPhase = x => (!x.phases || x.phases.includes(phase)) && (!x.segs || x.segs.includes(seg()));
   const order = (CONFIG.TESTIMONIAL_ORDER||{})[phase] || [];
@@ -717,6 +736,11 @@ function renderResult(){
     <p class="eyebrow">Pogledaj pre nego što otvoriš mejl</p>
     ${CONFIG.MAIN_VIDEO_MP4?`<div class="video glavni"><video src="${esc(CONFIG.MAIN_VIDEO_MP4)}" ${CONFIG.MAIN_VIDEO_POSTER?`poster="${esc(CONFIG.MAIN_VIDEO_POSTER)}"`:""} controls playsinline preload="metadata"></video></div>`:`<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?rel=0" title="${esc(vtitle)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`}
     ${url?ctas("fsf-cta1"):""}
+    ${NEXT.length?`<a class="card nextres" href="${esc(NEXT[0].url)}" target="_blank" rel="noopener">
+      <p class="eyebrow">Kad pogledaš ovo, sledeće je</p>
+      <h3>${esc(NEXT[0].t)}</h3>
+      <p>${esc(NEXT[0].d)}</p>
+      <span class="go">Video, ${NEXT[0].m} min →</span></a>`:""}
   </div>
 
   <div class="sec stack">

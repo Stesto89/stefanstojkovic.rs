@@ -96,6 +96,11 @@
 #fsf .btn.ctabig small{display:block;font-family:var(--body);font-weight:500;font-size:13px;letter-spacing:0;text-transform:none;color:inherit;opacity:.85;margin-top:2px}
 #fsf .alt{display:block;text-align:center;color:var(--muted);font-size:14px;text-decoration:underline;padding:6px}
 #fsf .sec{padding-top:28px;border-top:1px solid var(--line);margin-top:28px}
+#fsf .nextres{display:block;text-decoration:none;color:inherit;border-left:4px solid var(--accent);max-width:640px;margin:8px auto 0;width:100%;box-sizing:border-box}
+#fsf .nextres h3{margin:4px 0 6px}
+#fsf .nextres p{margin:0 0 8px;font-size:15px}
+#fsf .nextres .go{font-weight:700;color:var(--accent)}
+#fsf .nextres:hover{border-color:var(--accent)}
 #fsf .cmp{display:grid;gap:12px;grid-template-columns:1fr}
 @media (min-width:620px){#fsf .cmp{grid-template-columns:1fr 1fr}}
 #fsf .cmp .card h3{margin:4px 0 2px}
