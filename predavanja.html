@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798840615">
+<link rel="stylesheet" href="stil.css?v=1798840812">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -281,7 +281,7 @@
       </article>
     </div>
     <h3 class="konf-naslov">Najave sa konferencija</h3>
-    <div class="konf-traka traka" data-traka="32" tabindex="0" role="region" aria-label="Najave sa konferencija, traka se može pomerati prstom ili mišem">
+    <div class="konf-traka kretna" data-traka="32" tabindex="0" role="region" aria-label="Najave sa konferencija, traka se može pomerati prstom ili mišem">
       <div class="konf-kartice">
         <figure><img src="img/konferencije/rsg-balkans-2023.jpg" alt="Najava: Regional Scrum Gathering Balkans 2023"><figcaption>Regional Scrum Gathering Balkans 2023</figcaption></figure>
         <figure><img src="img/konferencije/abe-2024.jpg" alt="Najava: AgileByExample 2024, Poljska"><figcaption>AgileByExample 2024, Poljska</figcaption></figure>
@@ -647,25 +647,26 @@ kutije.forEach(function(box){
     if(stoji())return;
     pos+=brzina*dt;if(pos>=2*W)pos-=W;pisi(pos);
   }
-  function cekaj(ms){mirujeDo=Math.max(mirujeDo,performance.now()+ms);}
+  function cekaj(ms){if(mis)return;mirujeDo=Math.max(mirujeDo,performance.now()+ms);}
   box.addEventListener('scroll',function(){
     if(!W)return;var sl=box.scrollLeft;
     if(Math.abs(sl-zapisano)>2){cekaj(3000);pos=sl;}
     if(sl>=2.5*W)pisi(pos=sl-W);else if(sl<0.5*W)pisi(pos=sl+W);
   },{passive:true});
   box.addEventListener('pointerenter',function(e){if(e.pointerType!=='touch')mis=true;});
-  box.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch'){mis=false;cekaj(1000);}});
+  box.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch'){mis=false;mirujeDo=0;}});
   box.addEventListener('pointerdown',function(e){drzi=true;pos=box.scrollLeft;
     if(e.pointerType==='mouse'&&e.button===0)vuce={x:e.clientX,sl:box.scrollLeft,on:false,id:e.pointerId};});
   box.addEventListener('pointermove',function(e){if(!vuce||e.pointerId!==vuce.id)return;var dx=e.clientX-vuce.x;
     if(!vuce.on&&Math.abs(dx)>4){vuce.on=true;box.classList.add('traka-vuce');try{box.setPointerCapture(e.pointerId);}catch(x){}}
     if(vuce.on)box.scrollLeft=vuce.sl-dx;});
-  function pusti(){drzi=false;vuce=null;box.classList.remove('traka-vuce');cekaj(3000);pos=box.scrollLeft;}
+  function pusti(e){var mouse=e&&e.pointerType==='mouse';drzi=false;vuce=null;box.classList.remove('traka-vuce');pos=box.scrollLeft;
+    if(mouse){if(!box.matches(':hover')){mis=false;mirujeDo=0;}}else cekaj(3000);}
   box.addEventListener('pointerup',pusti);box.addEventListener('pointercancel',pusti);
   box.addEventListener('dragstart',function(e){e.preventDefault();});
   box.addEventListener('wheel',function(){cekaj(3000);},{passive:true});
-  box.addEventListener('focusin',function(){fokus=true;});
-  box.addEventListener('focusout',function(){fokus=false;cekaj(1000);});
+  box.addEventListener('focusin',function(){try{fokus=box.matches(':focus-visible');}catch(x){fokus=true;}});
+  box.addEventListener('focusout',function(){fokus=false;});
   box.addEventListener('keydown',function(){cekaj(3000);});
   if('IntersectionObserver' in window)new IntersectionObserver(function(z){vidljivo=z[0].isIntersecting;}).observe(box);
   var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(napravi,150);});

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798840615">
+<link rel="stylesheet" href="stil.css?v=1798840812">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -108,7 +108,7 @@ fbq('init','2146159002963753');fbq('track','PageView');
 
 <section class="vsl-dokaz">
   <div class="kontejner">
-    <h2 class="kl-naslov">Firme sa kojima sam radio</h2><div class="traka" data-traka="26" tabindex="0" role="region" aria-label="Firme sa kojima sam radio, traka se može pomerati prstom ili mišem"><ul class="kl-firme"><li><span class="kl-logo"><img src="img/klijenti/caplugs.webp" alt="Caplugs" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/yazaki.svg" alt="Yazaki Europe" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/gomex.webp" alt="Gomex" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/mad-head-games.webp" alt="Mad Head Games" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/playstudios.svg" alt="playStudios" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/patrick-burns.webp" alt="Patrick Burns Co." loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/qualiteh.webp" alt="Qualiteh" loading="lazy"></span></li><li><span class="kl-logo kl-veliki"><img src="img/klijenti/apokrifi.webp" alt="Apokrifi" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/otvori-llc.webp" alt="Otvori LLC" loading="lazy"></span></li><li><span class="kl-logo kl-floumate"><img src="img/klijenti/floumate-ikonica.svg" alt="Floumate" width="28" height="28"><span class="kl-fl-tekst" aria-hidden="true">Floumate</span></span></li><li><span class="kl-logo"><img src="img/klijenti/goluxland.webp" alt="Goluxland" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/zerina-zinger.jpg" alt="Zerina Zinger" loading="lazy"></span></li></ul></div>
+    <h2 class="kl-naslov">Firme sa kojima sam radio</h2><div class="kretna" data-traka="26" tabindex="0" role="region" aria-label="Firme sa kojima sam radio, traka se može pomerati prstom ili mišem"><ul class="kl-firme"><li><span class="kl-logo"><img src="img/klijenti/caplugs.webp" alt="Caplugs" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/yazaki.svg" alt="Yazaki Europe" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/gomex.webp" alt="Gomex" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/mad-head-games.webp" alt="Mad Head Games" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/playstudios.svg" alt="playStudios" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/patrick-burns.webp" alt="Patrick Burns Co." loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/qualiteh.webp" alt="Qualiteh" loading="lazy"></span></li><li><span class="kl-logo kl-veliki"><img src="img/klijenti/apokrifi.webp" alt="Apokrifi" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/otvori-llc.webp" alt="Otvori LLC" loading="lazy"></span></li><li><span class="kl-logo kl-floumate"><img src="img/klijenti/floumate-ikonica.svg" alt="Floumate" width="28" height="28"><span class="kl-fl-tekst" aria-hidden="true">Floumate</span></span></li><li><span class="kl-logo"><img src="img/klijenti/goluxland.webp" alt="Goluxland" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/zerina-zinger.jpg" alt="Zerina Zinger" loading="lazy"></span></li></ul></div>
     <h2 class="kl-sledeci">Šta kažu vlasnici i lideri sa kojima sam radio</h2>
     <div class="vsl-citati">
       <figure class="vsl-citat ima-video">
@@ -232,25 +232,26 @@ kutije.forEach(function(box){
     if(stoji())return;
     pos+=brzina*dt;if(pos>=2*W)pos-=W;pisi(pos);
   }
-  function cekaj(ms){mirujeDo=Math.max(mirujeDo,performance.now()+ms);}
+  function cekaj(ms){if(mis)return;mirujeDo=Math.max(mirujeDo,performance.now()+ms);}
   box.addEventListener('scroll',function(){
     if(!W)return;var sl=box.scrollLeft;
     if(Math.abs(sl-zapisano)>2){cekaj(3000);pos=sl;}
     if(sl>=2.5*W)pisi(pos=sl-W);else if(sl<0.5*W)pisi(pos=sl+W);
   },{passive:true});
   box.addEventListener('pointerenter',function(e){if(e.pointerType!=='touch')mis=true;});
-  box.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch'){mis=false;cekaj(1000);}});
+  box.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch'){mis=false;mirujeDo=0;}});
   box.addEventListener('pointerdown',function(e){drzi=true;pos=box.scrollLeft;
     if(e.pointerType==='mouse'&&e.button===0)vuce={x:e.clientX,sl:box.scrollLeft,on:false,id:e.pointerId};});
   box.addEventListener('pointermove',function(e){if(!vuce||e.pointerId!==vuce.id)return;var dx=e.clientX-vuce.x;
     if(!vuce.on&&Math.abs(dx)>4){vuce.on=true;box.classList.add('traka-vuce');try{box.setPointerCapture(e.pointerId);}catch(x){}}
     if(vuce.on)box.scrollLeft=vuce.sl-dx;});
-  function pusti(){drzi=false;vuce=null;box.classList.remove('traka-vuce');cekaj(3000);pos=box.scrollLeft;}
+  function pusti(e){var mouse=e&&e.pointerType==='mouse';drzi=false;vuce=null;box.classList.remove('traka-vuce');pos=box.scrollLeft;
+    if(mouse){if(!box.matches(':hover')){mis=false;mirujeDo=0;}}else cekaj(3000);}
   box.addEventListener('pointerup',pusti);box.addEventListener('pointercancel',pusti);
   box.addEventListener('dragstart',function(e){e.preventDefault();});
   box.addEventListener('wheel',function(){cekaj(3000);},{passive:true});
-  box.addEventListener('focusin',function(){fokus=true;});
-  box.addEventListener('focusout',function(){fokus=false;cekaj(1000);});
+  box.addEventListener('focusin',function(){try{fokus=box.matches(':focus-visible');}catch(x){fokus=true;}});
+  box.addEventListener('focusout',function(){fokus=false;});
   box.addEventListener('keydown',function(){cekaj(3000);});
   if('IntersectionObserver' in window)new IntersectionObserver(function(z){vidljivo=z[0].isIntersecting;}).observe(box);
   var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(napravi,150);});
