@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798817764">
+<link rel="stylesheet" href="stil.css?v=1798839110">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -22,7 +22,8 @@
   <div class="kontejner">
     <a class="logo" href="/">Stefan Stojković<span>.</span></a>
     <button class="meni-dugme" aria-label="Otvori meni" aria-expanded="false" aria-controls="meni">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ikona-meni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ikona-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <nav class="meni" id="meni"><a href="rad-sa-mnom">Rad sa mnom</a><a href="rezultati">Rezultati</a><a href="o-meni">O meni</a><a href="videi">Videi</a><a href="blog" aria-current="page">Blog</a><a href="alati">Besplatni alati</a><a class="dugme" href="poziv">Zakaži poziv</a></nav>
   </div>
@@ -40,7 +41,7 @@
 <div class="kontejner uzak clanak">
 <p>Dušan vodi agenciju u kojoj je posla bilo previše. Plan je bio jasan: još jedan čovek, oko 6.000 € za četiri meseca. Nije ga zaposlio, a primio je dva nova klijenta.</p>
 
-<p class="odgovor">Zaposli novog čoveka tek kad proveriš da tvom timu stvarno fale ruke. U većini agencija od 3 do 15 ljudi koje vidim, posao ne stoji zato što nema ko da ga radi, nego zato što čeka: na odgovor klijenta, na tvoju odluku, na doradu. Novi čovek tada ne ubrza posao. Samo i on počne da čeka.</p>
+<p class="odgovor">Zaposli novog čoveka tek kad proveriš da tvom timu stvarno fale ruke. U većini agencija od 3 do 15 ljudi koje vidim, posao stoji zato što čeka: na odgovor klijenta, na tvoju odluku, na doradu. Novi čovek tada ne ubrza posao. Samo i on počne da čeka.</p>
 
 <p>Prvo pitanje koje postavljam svakom vlasniku je jednostavno: <strong>dodaješ kapacitet ili ga oslobađaš?</strong> Kad je tim pun, skoro svi dodaju. Novog čoveka, novi alat, project managera, prekovremene sate. To košta, a često ne pomogne, jer se dodaje u tok posla koji niko nije nacrtao. Oslobađanje ide obrnuto: prvo vidiš gde posao stoji, pa skloniš razlog zbog kog stoji.</p>
 
@@ -51,13 +52,13 @@
 <p>Uzmi poslednji projekat koji je kasnio i zapiši tri stvari:</p>
 <ol>
   <li><strong>Koliko je dana prošlo</strong> od trenutka kad je klijent rekao „da” do trenutka kad je dobio rezultat.</li>
-  <li><strong>Koliko je od toga neko stvarno radio</strong> na tom projektu. Ne koliko je bio „u radu”, nego koliko sati je neko sedeo i radio baš na njemu.</li>
+  <li><strong>Koliko je od toga neko stvarno radio</strong> na tom projektu. Računaj sate u kojima je neko sedeo i radio baš na njemu.</li>
   <li><strong>Šta se dešavalo ostatak vremena.</strong> Čekalo se na materijal od klijenta? Na tvoje odobrenje? Na kolegu koji je bio na drugom projektu? Na doradu?</li>
 </ol>
 
 <p>Kad ovo uradim sa timom na radionici, rezultat skoro uvek iznenadi vlasnika. U jednoj agenciji od pet ljudi ispalo je da tim <strong>60% vremena provede čekajući</strong>: na odgovor, na odobrenje, na podatak od klijenta, na vlasnika. Kad je toliko vremena čekanje, novi čovek dobija 60% vremena čekanja kao i svi ostali.</p>
 
-<h2>Zašto novi čovek često napravi više posla, a ne manje?</h2>
+<h2>Zašto novi čovek često napravi više posla?</h2>
 
 <p>Zato što svaki novi čovek u timu donosi i nove veze. Više ljudi znači više pitanja, više primopredaja i više poruka koje stižu do tebe. Ako odluke i danas prolaze kroz tebe, sa novim čovekom prolaziće još više njih.</p>
 
@@ -79,7 +80,7 @@
 
 <h2>Kada ipak treba zaposliti?</h2>
 
-<p>Ne kažem da nikad ne treba zaposliti. Kažem da zaposliš onda kada je to rešenje za pravi problem. Novi čovek ima smisla kada je ispunjeno sve troje:</p>
+<p>Zaposli onda kada je to rešenje za pravi problem. Novi čovek ima smisla kada je ispunjeno sve troje:</p>
 
 <div class="tabela-okvir"><table>
   <thead><tr><th>Proveri</th><th>Znak da je vreme za novog čoveka</th><th>Znak da prvo treba osloboditi kapacitet</th></tr></thead>
@@ -106,10 +107,10 @@
 
 <h2>Česta pitanja</h2>
 <div class="cesta-pitanja">
-  <details><summary>Koliko košta novi zaposleni u agenciji?</summary><p>Zavisi od pozicije i tržišta, ali računaj i ono što ne piše u ugovoru: uvođenje, vreme iskusnih ljudi koje ode na objašnjavanje i mesece dok novi čovek ne radi punim kapacitetom. Kod Floumate-a je samo plata za četiri meseca bila oko 6.000 €.</p></details>
-  <details><summary>Kako da znam da li je problem u ljudima ili u sistemu?</summary><p>Ako različiti ljudi prave iste greške i zaglave na istim mestima, problem je u sistemu. Ako jedna osoba zaglavi tamo gde druge ne zaglave, onda je problem u toj ulozi ili u toj osobi.</p></details>
-  <details><summary>Da li je outsourcing ili freelancer bolje rešenje od zapošljavanja?</summary><p>Važi isto pravilo. Spoljni saradnik koji ulazi u tok gde posao čeka, čekaće i on, samo ćeš ga plaćati po satu. Prvo vidi gde posao stoji.</p></details>
-  <details><summary>Koliko traje da se oslobodi kapacitet?</summary><p>Kreće se od jednog uskog grla, a ne od cele firme, i promena se meri svake nedelje: koliko posao čeka, koliko se vraća na doradu, koliko pitanja stiže do tebe. Koliko traje do punog efekta zavisi od firme, i to je jedna od stvari koje proverimo na prvom razgovoru.</p></details>
+  <details><summary>Koliko košta novi zaposleni u agenciji?<span class="pm" aria-hidden="true"></span></summary><p>Zavisi od pozicije i tržišta, ali računaj i ono što ne piše u ugovoru: uvođenje, vreme iskusnih ljudi koje ode na objašnjavanje i mesece dok novi čovek ne radi punim kapacitetom. Kod Floumate-a je samo plata za četiri meseca bila oko 6.000 €.</p></details>
+  <details><summary>Kako da znam da li je problem u ljudima ili u sistemu?<span class="pm" aria-hidden="true"></span></summary><p>Ako različiti ljudi prave iste greške i zaglave na istim mestima, problem je u sistemu. Ako jedna osoba zaglavi tamo gde druge ne zaglave, onda je problem u toj ulozi ili u toj osobi.</p></details>
+  <details><summary>Da li je outsourcing ili freelancer bolje rešenje od zapošljavanja?<span class="pm" aria-hidden="true"></span></summary><p>Važi isto pravilo. Spoljni saradnik koji ulazi u tok gde posao čeka, čekaće i on, samo ćeš ga plaćati po satu. Prvo vidi gde posao stoji.</p></details>
+  <details><summary>Koliko traje da se oslobodi kapacitet?<span class="pm" aria-hidden="true"></span></summary><p>Kreće se od jednog uskog grla i promena se meri svake nedelje: koliko posao čeka, koliko se vraća na doradu, koliko pitanja stiže do tebe. Koliko traje do punog efekta zavisi od firme, i to je jedna od stvari koje proverimo na prvom razgovoru.</p></details>
 </div>
 
 <aside class="cta-blok kraj"><strong>Gde posao čeka kod tebe?</strong><p>Na Mapi uskih grla za jedan dan sa tvojim timom vidimo ceo tok posla, od upita do isporuke, i biramo jedno usko grlo koje rešavamo prvo.</p><a class="dugme" href="mapa-uskih-grla">Pogledaj Mapu uskih grla</a></aside>
@@ -120,7 +121,7 @@
 </aside>
 </div>
 </article>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Da li da zaposlim novog čoveka ili prvo da oslobodim kapacitet?", "description": "Pre nego što zaposliš novog čoveka u agenciji, proveri da li ti fale ruke ili posao čeka. Tri pitanja, računica i primer agencije koja je primila dva klijenta bez novog zaposlenog.", "datePublished": "2026-11-12", "dateModified": "2026-11-12", "inLanguage": "sr-Latn", "mainEntityOfPage": "https://stefanstojkovic.rs/zaposliti-novog-coveka-ili-osloboditi-kapacitet", "image": "https://stefanstojkovic.rs/img/stefan-hero.jpg", "author": {"@type": "Person", "name": "Stefan Stojković", "url": "https://stefanstojkovic.rs/o-meni", "sameAs": ["https://www.linkedin.com/in/stefanstojkovic", "https://www.youtube.com/@biz.systems"]}, "publisher": {"@type": "Organization", "name": "Futurist Systems", "url": "https://stefanstojkovic.rs"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Koliko košta novi zaposleni u agenciji?", "acceptedAnswer": {"@type": "Answer", "text": "Zavisi od pozicije i tržišta, ali računaj i ono što ne piše u ugovoru: uvođenje, vreme iskusnih ljudi koje ode na objašnjavanje i mesece dok novi čovek ne radi punim kapacitetom. Kod Floumate-a je samo plata za četiri meseca bila oko 6.000 €."}}, {"@type": "Question", "name": "Kako da znam da li je problem u ljudima ili u sistemu?", "acceptedAnswer": {"@type": "Answer", "text": "Ako različiti ljudi prave iste greške i zaglave na istim mestima, problem je u sistemu. Ako jedna osoba zaglavi tamo gde druge ne zaglave, onda je problem u toj ulozi ili u toj osobi."}}, {"@type": "Question", "name": "Da li je outsourcing ili freelancer bolje rešenje od zapošljavanja?", "acceptedAnswer": {"@type": "Answer", "text": "Važi isto pravilo. Spoljni saradnik koji ulazi u tok gde posao čeka, čekaće i on, samo ćeš ga plaćati po satu. Prvo vidi gde posao stoji."}}, {"@type": "Question", "name": "Koliko traje da se oslobodi kapacitet?", "acceptedAnswer": {"@type": "Answer", "text": "Kreće se od jednog uskog grla, a ne od cele firme, i promena se meri svake nedelje: koliko posao čeka, koliko se vraća na doradu, koliko pitanja stiže do tebe. Koliko traje do punog efekta zavisi od firme, i to je jedna od stvari koje proverimo na prvom razgovoru."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Da li da zaposlim novog čoveka ili prvo da oslobodim kapacitet?", "description": "Pre nego što zaposliš novog čoveka u agenciji, proveri da li ti fale ruke ili posao čeka. Tri pitanja, računica i primer agencije koja je primila dva klijenta bez novog zaposlenog.", "datePublished": "2026-11-12", "dateModified": "2026-11-12", "inLanguage": "sr-Latn", "mainEntityOfPage": "https://stefanstojkovic.rs/zaposliti-novog-coveka-ili-osloboditi-kapacitet", "image": "https://stefanstojkovic.rs/img/stefan-hero.jpg", "author": {"@type": "Person", "name": "Stefan Stojković", "url": "https://stefanstojkovic.rs/o-meni", "sameAs": ["https://www.linkedin.com/in/stefanstojkovic", "https://www.youtube.com/@biz.systems"]}, "publisher": {"@type": "Organization", "name": "Futurist Systems", "url": "https://stefanstojkovic.rs"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Koliko košta novi zaposleni u agenciji?", "acceptedAnswer": {"@type": "Answer", "text": "Zavisi od pozicije i tržišta, ali računaj i ono što ne piše u ugovoru: uvođenje, vreme iskusnih ljudi koje ode na objašnjavanje i mesece dok novi čovek ne radi punim kapacitetom. Kod Floumate-a je samo plata za četiri meseca bila oko 6.000 €."}}, {"@type": "Question", "name": "Kako da znam da li je problem u ljudima ili u sistemu?", "acceptedAnswer": {"@type": "Answer", "text": "Ako različiti ljudi prave iste greške i zaglave na istim mestima, problem je u sistemu. Ako jedna osoba zaglavi tamo gde druge ne zaglave, onda je problem u toj ulozi ili u toj osobi."}}, {"@type": "Question", "name": "Da li je outsourcing ili freelancer bolje rešenje od zapošljavanja?", "acceptedAnswer": {"@type": "Answer", "text": "Važi isto pravilo. Spoljni saradnik koji ulazi u tok gde posao čeka, čekaće i on, samo ćeš ga plaćati po satu. Prvo vidi gde posao stoji."}}, {"@type": "Question", "name": "Koliko traje da se oslobodi kapacitet?", "acceptedAnswer": {"@type": "Answer", "text": "Kreće se od jednog uskog grla i promena se meri svake nedelje: koliko posao čeka, koliko se vraća na doradu, koliko pitanja stiže do tebe. Koliko traje do punog efekta zavisi od firme, i to je jedna od stvari koje proverimo na prvom razgovoru."}}]}</script>
 </main>
 <footer class="podnozje">
   <div class="kontejner">
@@ -130,7 +131,7 @@
         <p style="margin-top:14px">Pomažem vlasnicima digitalnih uslužnih biznisa da prime više klijenata bez proporcionalnog povećanja tima i da izađu iz operative.</p>
       </div>
       <div>
-        <h4>Saradnja</h4>
+        <h3>Saradnja</h3>
         <ul>
           <li><a href="mapa-uskih-grla">Mapa uskih grla</a></li>
           <li><a href="operativni-sistem-rasta">Operativni sistem rasta</a></li>
@@ -140,7 +141,7 @@
         </ul>
       </div>
       <div>
-        <h4>Besplatno</h4>
+        <h3>Besplatno</h3>
         <ul>
           <li><a href="faza">U kojoj je fazi tvoj biznis?</a></li>
           <li><a href="studija-slucaja">Studija slučaja</a></li>
@@ -151,20 +152,26 @@
         </ul>
       </div>
       <div>
-        <h4>Prati me</h4>
+        <h3>Prati me</h3>
         <ul><li><a href="https://www.youtube.com/@biz.systems" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/biznis.sistemi/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/in/stefanstojkovic" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:stef@futurist.coach">stef@futurist.coach</a></li></ul>
       </div>
     </div>
     <div class="dno">
-      <span>© 2026 Stefan Stojković · Futurist Systems</span>
+      <span>© <span class="god">2026</span> Stefan Stojković · Futurist Systems</span>
       <span><a href="privatnost">Politika privatnosti</a> · <a href="uslovi">Uslovi korišćenja</a></span>
     </div>
   </div>
+  <script>document.querySelectorAll('.god').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
 </footer>
 
 <script>
 (function(){var d=document.querySelector('.meni-dugme'),m=document.getElementById('meni');
-if(!d||!m)return;d.addEventListener('click',function(){var o=m.classList.toggle('otvoren');d.setAttribute('aria-expanded',o)});})();
+if(!d||!m)return;d.addEventListener('click',function(){var o=m.classList.toggle('otvoren');d.setAttribute('aria-expanded',o);d.setAttribute('aria-label',o?'Zatvori meni':'Otvori meni')});})();
+(function(){document.querySelectorAll('.klip-okvir').forEach(function(w){var v=w.querySelector('video'),b=w.querySelector('.klip-plej');if(!v||!b)return;
+b.addEventListener('click',function(){v.play();});
+v.addEventListener('play',function(){w.classList.add('igra');});
+v.addEventListener('pause',function(){w.classList.remove('igra');});
+v.addEventListener('ended',function(){w.classList.remove('igra');});});})();
 </script>
 
 </body>

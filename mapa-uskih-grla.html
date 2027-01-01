@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798817764">
+<link rel="stylesheet" href="stil.css?v=1798839110">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -22,7 +22,8 @@
   <div class="kontejner">
     <a class="logo" href="/">Stefan Stojković<span>.</span></a>
     <button class="meni-dugme" aria-label="Otvori meni" aria-expanded="false" aria-controls="meni">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ikona-meni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ikona-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <nav class="meni" id="meni"><a href="rad-sa-mnom" aria-current="page">Rad sa mnom</a><a href="rezultati">Rezultati</a><a href="o-meni">O meni</a><a href="videi">Videi</a><a href="blog">Blog</a><a href="alati">Besplatni alati</a><a class="dugme" href="poziv">Zakaži poziv</a></nav>
   </div>
@@ -33,7 +34,7 @@
     <div>
       <span class="nadnaslov">Radionica + Plan rasta</span>
       <h1>Otkrij gde gubiš vreme, kapacitet i novac.</h1>
-      <p class="uvod">Mapa uskih grla je radionica na kojoj sa tobom i tvojim timom mapiramo ceo tok posla, od prvog upita do preporuke. Za dve nedelje dobijaš jasnu sliku gde firma gubi novac i vreme, i tri prioriteta koji te najbrže vode do stabilnosti, a posle toga do rasta.</p>
+      <p class="uvod">Sa tobom i timom za jedan dan mapiramo ceo tok posla, od prvog upita do preporuke. Za dve nedelje dobijaš gde firma gubi novac i vreme i tri prioriteta za narednih 6 do 9 meseci.</p>
       <div class="dugmad">
         <a class="dugme" href="poziv">Zakaži poziv</a>
         <a class="dugme obrubljeno" href="#sta-dobijas">Šta dobijaš</a>
@@ -49,7 +50,7 @@
 
 <div class="cinjenice">
   <div class="kontejner">
-    <div><b>Trajanje</b>1 dan radionice, izveštaj i plan za dve nedelje</div>
+    <div><b>Trajanje</b>1 dan radionice, izveštaj i plan stižu u roku od dve nedelje</div>
     <div><b>Format</b>uživo kod tebe ili online</div>
     <div><b>Ko učestvuje</b>ti i ljudi koji nose isporuku</div>
     <div><b>Ulaganje</b>manje od jedne plate novog zaposlenog</div>
@@ -110,7 +111,7 @@
     <div>
       <span class="nadnaslov">Šta dobijaš</span>
       <h2>Plan rasta sa brojkama za tvoj biznis</h2>
-      <p>Posle dve nedelje imaš brojke i mapu, pa odluke donosiš na osnovu činjenica, a ne procene.</p>
+      <p>Posle dve nedelje imaš brojke i mapu, pa odluke donosiš na osnovu brojki iz svoje firme.</p>
       <ul class="lista">
         <li>Mapu celog sistema: drvo ciljeva, mapu isporuke (od upita do preporuke) i mapu kanala preko kojih dolaze klijenti, sa označenim mestima gde posao zapinje</li>
         <li>Merenje: koliko traje svaki korak i koliko posao čeka između koraka</li>
@@ -182,7 +183,7 @@
 <section class="sekcija krem">
   <div class="kontejner">
     <span class="nadnaslov">Kako izgleda rad sa mnom</span>
-    <h2>Radionica, a ne prezentacija</h2>
+    <h2>Šta kažu ljudi posle radionice</h2>
     <p class="uvod">Utisci učesnika mojih radionica i treninga. Na treninzima za Mokrogorsku poslovnu školu prosečna ocena predavača mi je 4,8 od 5.</p>
     <div class="utisci-foto">
       <figure class="utisak-foto"><blockquote>„Stefan je na jednostavan i jasan način predstavio vizuelni alat drvo ciljeva, koji pomaže da se otkriju ključni izazovi i sukobi u timovima i organizacijama. Posebno mi se dopalo kako uz pomoć boja i semafor sistema možemo sagledati stanje i prioritete.”</blockquote><figcaption><img src="img/utisci/aleksandra-kovacevic.jpg" alt="Aleksandra Kovačević" loading="lazy" width="56" height="56"><div><strong>Aleksandra Kovačević</strong><span>poslovna konsultantkinja, <b>Fail Coach Adria</b></span></div></figcaption></figure>
@@ -218,10 +219,10 @@
 <section class="sekcija krem">
   <div class="kontejner uzak faq">
     <div class="centar" style="margin-bottom:24px"><h2>Pitanja o radionici</h2></div>
-    <details><summary>Šta ako nemam tim?</summary><p>Onda mapiramo tvoj posao i tvoju nedelju: gde ti odlazi vreme, šta se ponavlja i šta čeka na tebe. Za solo vlasnika je ovo najbolji trenutak, jer sistem postaviš pre prvih ljudi, a ne posle.</p></details>
-    <details><summary>Treba li mi tačne brojke pre radionice?</summary><p>Ne moraju da budu savršene. Uzimamo ono što imaš. Ako neke brojke nema, dogovaramo kako da je izmerimo prvih nedelja.</p></details>
-    <details><summary>Ko iz tima treba da bude na radionici?</summary><p>Ljudi koji nose isporuku i oni koji razgovaraju sa klijentima. Kod manjih timova najčešće svi.</p></details>
-    <details><summary>Koliko košta?</summary><p>Manje od jedne plate novog zaposlenog. Tačan iznos zavisi od veličine tima i od toga da li je radionica uživo ili online, pa ga dobijaš na pozivu.</p></details>
+    <details><summary>Šta ako nemam tim?<span class="pm" aria-hidden="true"></span></summary><p>Onda mapiramo tvoj posao i tvoju nedelju: gde ti odlazi vreme, šta se ponavlja i šta čeka na tebe. Za solo vlasnika je ovo najbolji trenutak, jer sistem postaviš pre prvih ljudi.</p></details>
+    <details><summary>Treba li mi tačne brojke pre radionice?<span class="pm" aria-hidden="true"></span></summary><p>Ne moraju da budu savršene. Uzimamo ono što imaš. Ako neke brojke nema, dogovaramo kako da je izmerimo prvih nedelja.</p></details>
+    <details><summary>Ko iz tima treba da bude na radionici?<span class="pm" aria-hidden="true"></span></summary><p>Ljudi koji nose isporuku i oni koji razgovaraju sa klijentima. Kod manjih timova najčešće svi.</p></details>
+    <details><summary>Koliko košta?<span class="pm" aria-hidden="true"></span></summary><p>Manje od jedne plate novog zaposlenog. Tačan iznos zavisi od veličine tima i od toga da li je radionica uživo ili online, pa ga dobijaš na pozivu.</p></details>
   </div>
 </section>
 
@@ -263,7 +264,7 @@
         <p style="margin-top:14px">Pomažem vlasnicima digitalnih uslužnih biznisa da prime više klijenata bez proporcionalnog povećanja tima i da izađu iz operative.</p>
       </div>
       <div>
-        <h4>Saradnja</h4>
+        <h3>Saradnja</h3>
         <ul>
           <li><a href="mapa-uskih-grla">Mapa uskih grla</a></li>
           <li><a href="operativni-sistem-rasta">Operativni sistem rasta</a></li>
@@ -273,7 +274,7 @@
         </ul>
       </div>
       <div>
-        <h4>Besplatno</h4>
+        <h3>Besplatno</h3>
         <ul>
           <li><a href="faza">U kojoj je fazi tvoj biznis?</a></li>
           <li><a href="studija-slucaja">Studija slučaja</a></li>
@@ -284,15 +285,16 @@
         </ul>
       </div>
       <div>
-        <h4>Prati me</h4>
+        <h3>Prati me</h3>
         <ul><li><a href="https://www.youtube.com/@biz.systems" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/biznis.sistemi/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/in/stefanstojkovic" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:stef@futurist.coach">stef@futurist.coach</a></li></ul>
       </div>
     </div>
     <div class="dno">
-      <span>© 2026 Stefan Stojković · Futurist Systems</span>
+      <span>© <span class="god">2026</span> Stefan Stojković · Futurist Systems</span>
       <span><a href="privatnost">Politika privatnosti</a> · <a href="uslovi">Uslovi korišćenja</a></span>
     </div>
   </div>
+  <script>document.querySelectorAll('.god').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
 </footer>
 <div class="popup" id="popup" data-sekunde="20" data-kraj="1" role="dialog" aria-modal="true" aria-labelledby="popup-naslov" hidden>
   <div class="popup-kartica">
@@ -305,7 +307,12 @@
 </div>
 <script>
 (function(){var d=document.querySelector('.meni-dugme'),m=document.getElementById('meni');
-if(!d||!m)return;d.addEventListener('click',function(){var o=m.classList.toggle('otvoren');d.setAttribute('aria-expanded',o)});})();
+if(!d||!m)return;d.addEventListener('click',function(){var o=m.classList.toggle('otvoren');d.setAttribute('aria-expanded',o);d.setAttribute('aria-label',o?'Zatvori meni':'Otvori meni')});})();
+(function(){document.querySelectorAll('.klip-okvir').forEach(function(w){var v=w.querySelector('video'),b=w.querySelector('.klip-plej');if(!v||!b)return;
+b.addEventListener('click',function(){v.play();});
+v.addEventListener('play',function(){w.classList.add('igra');});
+v.addEventListener('pause',function(){w.classList.remove('igra');});
+v.addEventListener('ended',function(){w.classList.remove('igra');});});})();
 </script>
 <script>
 (function(){

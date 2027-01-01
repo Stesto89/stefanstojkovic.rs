@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798817764">
+<link rel="stylesheet" href="stil.css?v=1798839110">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -22,7 +22,8 @@
   <div class="kontejner">
     <a class="logo" href="/">Stefan Stojković<span>.</span></a>
     <button class="meni-dugme" aria-label="Otvori meni" aria-expanded="false" aria-controls="meni">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ikona-meni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ikona-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <nav class="meni" id="meni"><a href="rad-sa-mnom">Rad sa mnom</a><a href="rezultati">Rezultati</a><a href="o-meni">O meni</a><a href="videi">Videi</a><a href="blog" aria-current="page">Blog</a><a href="alati">Besplatni alati</a><a class="dugme" href="poziv">Zakaži poziv</a></nav>
   </div>
@@ -62,7 +63,7 @@
   </tbody>
 </table></div>
 
-<p>Broj ljudi u tabeli je tipičan, ne pravilo. Fazu određuje ključna kočnica, ne broj zaposlenih. Faze od 6 do 9 su ovde opisane okvirno, jer radim najviše sa firmama od 1 do 19 ljudi, pa njih u nastavku opisujem detaljnije.</p>
+<p>Broj ljudi u tabeli je okviran. Fazu određuje ključna kočnica. Faze od 6 do 9 su ovde opisane okvirno, jer radim najviše sa firmama od 1 do 19 ljudi, pa njih u nastavku opisujem detaljnije.</p>
 
 <h2>Faza 2, Ritam: klijenti dolaze na talase</h2>
 
@@ -118,10 +119,10 @@
 
 <h2>Česta pitanja</h2>
 <div class="cesta-pitanja">
-  <details><summary>Da li je faza isto što i veličina firme?</summary><p>Nije. Veličina je samo okvir. Fazu određuje ključna kočnica: firma od 15 ljudi u kojoj sve prolazi kroz vlasnika je u fazi Rasterećenja, bez obzira na broj zaposlenih.</p></details>
-  <details><summary>U kojoj fazi je većina malih agencija?</summary><p>Agencije od 3 do 15 ljudi koje vidim najčešće su u fazi Rasterećenja ili Fokusa: sve prolazi kroz vlasnika, ili firma radi sve za svakoga.</p></details>
-  <details><summary>Koliko traje jedna faza?</summary><p>Ne postoji fiksno trajanje. Neke firme prođu fazu za nekoliko meseci, a neke ostanu u njoj godinama, jer rade na stvarima iz pogrešne faze.</p></details>
-  <details><summary>Da li je upitnik besplatan?</summary><p>Jeste. Traje oko 5 minuta, rezultat vidiš odmah, a plan sa koracima stiže na mejl.</p></details>
+  <details><summary>Da li je faza isto što i veličina firme?<span class="pm" aria-hidden="true"></span></summary><p>Nije. Veličina je samo okvir. Fazu određuje ključna kočnica: firma od 15 ljudi u kojoj sve prolazi kroz vlasnika je u fazi Rasterećenja, bez obzira na broj zaposlenih.</p></details>
+  <details><summary>U kojoj fazi je većina malih agencija?<span class="pm" aria-hidden="true"></span></summary><p>Agencije od 3 do 15 ljudi koje vidim najčešće su u fazi Rasterećenja ili Fokusa: sve prolazi kroz vlasnika, ili firma radi sve za svakoga.</p></details>
+  <details><summary>Koliko traje jedna faza?<span class="pm" aria-hidden="true"></span></summary><p>Ne postoji fiksno trajanje. Neke firme prođu fazu za nekoliko meseci, a neke ostanu u njoj godinama, jer rade na stvarima iz pogrešne faze.</p></details>
+  <details><summary>Da li je upitnik besplatan?<span class="pm" aria-hidden="true"></span></summary><p>Jeste. Traje oko 5 minuta, rezultat vidiš odmah, a plan sa koracima stiže na mejl.</p></details>
 </div>
 
 <aside class="cta-blok kraj"><strong>U kojoj je fazi tvoj biznis?</strong><p>Upitnik od 5 minuta: tvoja faza, ključna kočnica i 3 koraka za narednih 30 dana, sa planom na mejl.</p><a class="dugme" href="faze-biznisa">Saznaj svoju fazu</a></aside>
@@ -142,7 +143,7 @@
         <p style="margin-top:14px">Pomažem vlasnicima digitalnih uslužnih biznisa da prime više klijenata bez proporcionalnog povećanja tima i da izađu iz operative.</p>
       </div>
       <div>
-        <h4>Saradnja</h4>
+        <h3>Saradnja</h3>
         <ul>
           <li><a href="mapa-uskih-grla">Mapa uskih grla</a></li>
           <li><a href="operativni-sistem-rasta">Operativni sistem rasta</a></li>
@@ -152,7 +153,7 @@
         </ul>
       </div>
       <div>
-        <h4>Besplatno</h4>
+        <h3>Besplatno</h3>
         <ul>
           <li><a href="faza">U kojoj je fazi tvoj biznis?</a></li>
           <li><a href="studija-slucaja">Studija slučaja</a></li>
@@ -163,20 +164,26 @@
         </ul>
       </div>
       <div>
-        <h4>Prati me</h4>
+        <h3>Prati me</h3>
         <ul><li><a href="https://www.youtube.com/@biz.systems" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/biznis.sistemi/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/in/stefanstojkovic" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:stef@futurist.coach">stef@futurist.coach</a></li></ul>
       </div>
     </div>
     <div class="dno">
-      <span>© 2026 Stefan Stojković · Futurist Systems</span>
+      <span>© <span class="god">2026</span> Stefan Stojković · Futurist Systems</span>
       <span><a href="privatnost">Politika privatnosti</a> · <a href="uslovi">Uslovi korišćenja</a></span>
     </div>
   </div>
+  <script>document.querySelectorAll('.god').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
 </footer>
 
 <script>
 (function(){var d=document.querySelector('.meni-dugme'),m=document.getElementById('meni');
-if(!d||!m)return;d.addEventListener('click',function(){var o=m.classList.toggle('otvoren');d.setAttribute('aria-expanded',o)});})();
+if(!d||!m)return;d.addEventListener('click',function(){var o=m.classList.toggle('otvoren');d.setAttribute('aria-expanded',o);d.setAttribute('aria-label',o?'Zatvori meni':'Otvori meni')});})();
+(function(){document.querySelectorAll('.klip-okvir').forEach(function(w){var v=w.querySelector('video'),b=w.querySelector('.klip-plej');if(!v||!b)return;
+b.addEventListener('click',function(){v.play();});
+v.addEventListener('play',function(){w.classList.add('igra');});
+v.addEventListener('pause',function(){w.classList.remove('igra');});
+v.addEventListener('ended',function(){w.classList.remove('igra');});});})();
 </script>
 
 </body>

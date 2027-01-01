@@ -319,8 +319,8 @@ p { margin: 0 0 1em; }
 .faq details { border-bottom: 1px solid var(--linija); padding: 20px 0; }
 .faq summary { cursor: pointer; font-weight: 700; font-size: 1.08rem; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--naglasak); font-size: 1.5rem; line-height: 1; font-weight: 600; }
-.faq details[open] summary::after { content: "–"; }
+.faq summary .pm::before { content: "+"; color: var(--naglasak); font-size: 1.5rem; line-height: 1; font-weight: 600; }
+.faq details[open] summary .pm::before { content: "–"; }
 .faq details p { margin: 14px 0 0; color: var(--tekst-2); }
 
 /* Citat */
@@ -356,7 +356,7 @@ p { margin: 0 0 1em; }
 .podnozje .kolone { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
 @media (max-width: 900px) { .podnozje .kolone { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .podnozje .kolone { grid-template-columns: 1fr; } }
-.podnozje h4 { color: var(--bela); font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 14px; }
+.podnozje h3 { color: var(--bela); font-size: .85rem; font-weight: 700; line-height: 1.12; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 14px; }
 .podnozje ul { list-style: none; padding: 0; margin: 0; }
 .podnozje li { margin-bottom: 8px; }
 .podnozje a { text-decoration: none; color: var(--tekst-svetli); }
@@ -527,8 +527,8 @@ p { margin: 0 0 1em; }
 .cesta-pitanja details { border-top: 1px solid var(--linija); padding: 16px 0; }
 .cesta-pitanja details:last-child { border-bottom: 1px solid var(--linija); }
 .cesta-pitanja summary { cursor: pointer; font-weight: 800; font-size: 1.08rem; list-style: none; display: flex; justify-content: space-between; gap: 14px; }
-.cesta-pitanja summary::after { content: "+"; color: var(--narandzasta); font-weight: 800; }
-.cesta-pitanja details[open] summary::after { content: "−"; }
+.cesta-pitanja summary .pm::before { content: "+"; color: var(--narandzasta); font-weight: 800; }
+.cesta-pitanja details[open] summary .pm::before { content: "−"; }
 .cesta-pitanja details p { margin: 10px 0 0; color: var(--tekst-2); font-size: 1.05rem; }
 .autor { display: grid; grid-template-columns: 96px 1fr; gap: 20px; align-items: start; border-top: 1px solid var(--linija); padding-top: 32px; margin-top: 40px; }
 .autor img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
@@ -585,3 +585,33 @@ p { margin: 0 0 1em; }
 .link-strelica::after { content: " →"; }
 .link-strelica:hover { text-decoration: underline; text-underline-offset: 3px; }
 .tamna .link-strelica { color: var(--naglasak); }
+
+/* Izmene januar 2027 */
+.pet-oznaka { margin: 16px 0 0; font-size: .95rem; color: var(--tekst-svetli); }
+
+/* Video sa dugmetom „Pusti video” */
+.klip-okvir { position: relative; }
+.klip-plej { position: absolute; left: 50%; top: 50%; width: 68px; height: 68px; margin: -34px 0 0 -34px; padding: 0; border: 0; background: none; cursor: pointer; filter: drop-shadow(0 6px 18px rgba(0,0,0,.45)); }
+.klip-plej svg { width: 100%; height: 100%; display: block; }
+.klip-plej:focus-visible { outline: 3px solid var(--bela); outline-offset: 4px; border-radius: 50%; }
+.klip-okvir.igra .klip-plej { display: none; }
+
+/* Meni na telefonu: ikona X kad je otvoren */
+.meni-dugme .ikona-x { display: none; }
+.meni-dugme[aria-expanded="true"] .ikona-x { display: block; }
+.meni-dugme[aria-expanded="true"] .ikona-meni { display: none; }
+
+/* Logotipi: Apokrifi ispunjava karticu; na telefonu jedan red koji se pomera vodoravno */
+.kl-logo.kl-veliki { padding: 0; overflow: hidden; background: #223040; }
+.kl-logo.kl-veliki img { max-width: none; max-height: none; width: 96px; height: 96px; }
+@media (max-width: 600px) { .kl-logo.kl-veliki img { width: 88px; height: 88px; } }
+@media (max-width: 600px) {
+  .kl-firme { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; gap: 12px; padding: 6px 4px 16px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+  .kl-firme li { flex: 0 0 132px; scroll-snap-align: start; }
+  .kl-logo { height: 74px; }
+}
+
+/* Kalendar: poruka dok se učitava */
+.kalendar { position: relative; }
+.kal-ucitava { position: absolute; left: 0; right: 0; top: 0; z-index: 1; margin: 0; min-height: 220px; display: grid; place-items: center; background: var(--bela); border: 1px solid var(--linija); border-radius: var(--radius); color: var(--tekst-2); font-weight: 600; }
+.kal-ucitava[hidden] { display: none; }

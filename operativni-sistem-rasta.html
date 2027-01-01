@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798817764">
+<link rel="stylesheet" href="stil.css?v=1798839110">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -22,7 +22,8 @@
   <div class="kontejner">
     <a class="logo" href="/">Stefan Stojković<span>.</span></a>
     <button class="meni-dugme" aria-label="Otvori meni" aria-expanded="false" aria-controls="meni">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ikona-meni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ikona-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <nav class="meni" id="meni"><a href="rad-sa-mnom" aria-current="page">Rad sa mnom</a><a href="rezultati">Rezultati</a><a href="o-meni">O meni</a><a href="videi">Videi</a><a href="blog">Blog</a><a href="alati">Besplatni alati</a><a class="dugme" href="poziv">Zakaži poziv</a></nav>
   </div>
@@ -62,9 +63,9 @@
   <div class="kontejner split">
     <div>
       <span class="nadnaslov">Zašto ovaj program postoji</span>
-      <h2>Ne učiš teoriju. Postavljaš sistem.</h2>
+      <h2>Za četiri meseca postaviš sistem u svojoj firmi.</h2>
       <p>Godinama sam držao radionice timovima i liderima. Ljudi izađu puni ideja, a za šest nedelja sve stoji. Znanje bez sprovođenja nije sistem.</p>
-      <p>Zato ovaj program ne ostavlja dokument u fioci. Svaki mesec se završava nečim što radi u tvojoj firmi, na tvojim klijentima, sa tvojim ljudima. Radimo na tvojim brojkama i tvojoj mapi, ne na opštim primerima.</p>
+      <p>Zato ovaj program ne ostavlja dokument u fioci. Svaki mesec se završava nečim što radi u tvojoj firmi, na tvojim klijentima, sa tvojim ljudima. Radimo na tvojim brojkama i tvojoj mapi.</p>
       <p><b>U grupi</b> ti sprovodiš promenu, a ja vodim, proveravam i ispravljam. <b>U 1:1 formatu</b> promenu sa tvojim ljudima sprovodimo moj tim i ja, a ti donosiš odluke.</p>
     </div>
     <div><img src="img/grupa-radionica.jpg" alt="Grupni rad na radionici" loading="lazy" style="border-radius:16px;box-shadow:var(--senka)"></div>
@@ -83,7 +84,7 @@
         <div><div class="oznaka-meseca">Mesec prvi</div><div class="veliki-broj">01</div><div class="ishod">Mapa i merila</div></div>
         <div>
           <ul class="lista">
-            <li>Cilj za narednih 12 meseci i kako znaš da je posao bolji, ne samo veći</li>
+            <li>Cilj za narednih 12 meseci i i po čemu ćeš znati da je posao bolji</li>
             <li>Mapa celog toka, od upita do preporuke, sa trajanjem i čekanjem</li>
             <li>Jedno usko grlo i tri prioriteta</li>
             <li>Početna merila: kapacitet, kašnjenja, dorade, tvoji sati u operativi</li>
@@ -100,7 +101,7 @@
             <li>Kriterijumi koje klijent prihvata, da dorade prestanu da budu pravilo</li>
             <li>Uloge i granice odgovornosti: ko šta odlučuje bez tebe</li>
             <li>Pravila eskalacije: šta tim rešava sam, a šta stiže do tebe</li>
-            <li>Delegiranje odluka, ne samo zadataka</li>
+            <li>Koje odluke tim donosi bez tebe</li>
           </ul>
           <p class="na-kraju">Na kraju drugog meseca manje pitanja i poruka ide kroz tebe.</p>
         </div>
@@ -112,7 +113,7 @@
             <li>Automatizujemo samo ono što je jasno i što se ponavlja</li>
             <li>Upit i kvalifikacija, uvođenje klijenta, statusi klijentima, izveštaji</li>
             <li>Jedno mesto gde se vidi tok posla, bez gomile alata</li>
-            <li>AI tamo gde skraćuje čekanje, a ne gde dodaje posao</li>
+            <li>AI samo tamo gde skraćuje čekanje</li>
           </ul>
           <p class="na-kraju">Na kraju trećeg meseca ručno ponavljanje se smanjuje, a ti ne juriš statuse.</p>
         </div>
@@ -123,7 +124,7 @@
           <ul class="lista">
             <li>Nedeljni pregled od 30 minuta: šta je planirano, šta se desilo, šta menjamo</li>
             <li>Očekivano naspram stvarnog: kapacitet, kašnjenja, opterećenje tima</li>
-            <li>Koliko ti donosi jedan dan rada po usluzi, a ne samo marža</li>
+            <li>Koliko ti donosi jedan dan rada na svakoj usluzi</li>
             <li>Provera spremnosti za narednu fazu rasta</li>
           </ul>
           <p class="na-kraju">Na kraju imaš ritam koji tim drži i kad ti nisi tu.</p>
@@ -136,7 +137,7 @@
 <section class="sekcija tamna">
   <div class="kontejner">
     <span class="nadnaslov">Kako izgleda rad</span>
-    <h2>Tvoj biznis, ne opšti primeri</h2>
+    <h2>Kako izgleda rad u programu</h2>
     <div class="mreza tri" style="margin-top:36px">
       <div class="kartica"><h3>Mapa uskih grla na startu</h3><p>Program počinje radionicom. Bez mape ne znamo šta je prvo, pa ne krećemo bez nje.</p></div>
       <div class="kartica"><h3>Sesija svake nedelje</h3><p>Prolazimo šta si postavio, gde je zapelo i šta je sledeći korak za tvoju firmu.</p></div>
@@ -157,7 +158,7 @@
         <div class="zvezdice">★★★★★</div>
         <div class="naslov-brojka">Isti tim, a skoro duplo više klijenata.</div>
         <div class="pre-posle"><div><b>Pre</b>10 klijenata, vlasnik 70 h nedeljno, 20% posla na doradi</div><div class="posle"><b>Posle</b>18 klijenata, vlasnik 40 h, dorade 6%</div></div>
-        <p>AutoFlow, agencija od pet ljudi koja radi automatizacije. Marža je porasla sa 44% na 66%, bez zapošljavanja novih ljudi.</p>
+        <p>Agencija od pet ljudi koja radi automatizacije. Marža je porasla sa 44% na 66%, bez zapošljavanja novih ljudi.</p>
         <div class="ko"><div><strong>Studija slučaja</strong><span><a href="studija-slucaja">Pogledaj ceo video</a></span></div></div>
       </div>
       <div class="kartica rezultat">
@@ -215,7 +216,7 @@
           <li>4 meseca, posle Mape uskih grla</li>
           <li>Ti sprovodiš, ja vodim i proveravam</li>
           <li>Sesija svake nedelje + chat podrška</li>
-          <li>2 h grupna sesija nedeljno + 1 do 3 h rada na tvojoj firmi. To nije domaći zadatak, to su sati koje vraćaš iz operative.</li>
+          <li>2 h grupna sesija nedeljno + 1 do 3 h rada na tvojoj firmi. Te sate vraćaš iz operative.</li>
           <li>Za male timove koji hoće da sprovode sami</li>
         </ul>
         <p class="cena-linija">Cenu i termin starta dobijaš na pozivu.</p>
@@ -249,7 +250,7 @@
   <div class="kontejner">
     <span class="nadnaslov">Operativni sistem rasta 1:1</span>
     <h2>Kako izgleda nedelja u 1:1</h2>
-    <p class="uvod" style="margin-bottom:40px">Promenu sa tvojim ljudima sprovodimo moj tim i ja. Ti ne vodiš projekat, nego donosiš odluke. Svaka nedelja ima isti ritam, da uvek znaš šta se radi i ko šta preuzima.</p>
+    <p class="uvod" style="margin-bottom:40px">Promenu sa tvojim ljudima sprovodimo moj tim i ja. Tvoj posao su odluke. Projekat vodimo moj tim i ja. Svaka nedelja ima isti ritam, da uvek znaš šta se radi i ko šta preuzima.</p>
     <div class="koraci svetli">
       <div class="korak">
         <h3>Otvaranje nedelje</h3>
@@ -304,7 +305,7 @@
 
 <section class="sekcija tamna">
   <div class="kontejner uzak centar">
-    <p class="citat-veliki" style="color:#fff">Sistem ćeš praviti u svakom slučaju. Pitanje je samo da li sada, ili posle još jednog klijenta primljenog preko kapaciteta.</p>
+    <p class="citat-veliki" style="color:#fff">Sistem ćeš praviti u svakom slučaju. Lakše je sada, pre nego što primiš još jednog klijenta preko kapaciteta.</p>
     <div class="dugmad"><a class="dugme" href="poziv">Zakaži poziv</a></div>
   </div>
 </section>
@@ -312,11 +313,11 @@
 <section class="sekcija krem">
   <div class="kontejner uzak faq">
     <div class="centar" style="margin-bottom:24px"><h2>Pitanja o programu</h2></div>
-    <details><summary>Da li je grupa dovoljno lična za moj biznis?</summary><p>Jeste. Svako radi na svojoj mapi i svojim brojkama. Grupa ti daje ljude koji rešavaju iste probleme, a povratnu informaciju dobijaš na svoj biznis.</p></details>
-    <details><summary>Šta ako posle četiri meseca nismo gotovi?</summary><p>Četiri meseca su dovoljna da se postavi sistem za jedno usko grlo. Ako posle toga želiš da nastaviš na sledećem, to zajedno dogovaramo. Ništa se ne produžava samo od sebe.</p></details>
-    <details><summary>Kada se vide prvi rezultati?</summary><p>Posle prvog meseca znaš gde se gubi kapacitet i šta menjaš prvo. Od drugog meseca manje pitanja i odluka ide kroz tebe. Pomak u brojkama (kapacitet, čekanje, tvoji sati u operativi) obično se vidi za tri do četiri meseca, a kod većih promena u timu za šest do devet.</p></details>
-    <details><summary>Moram li da uvedem novi CRM ili neki drugi alat?</summary><p>Ne. Koristimo ono što imaš gde god može. Novi alat uvodimo samo kad se jasno isplati.</p></details>
-    <details><summary>Kako se plaća?</summary><p>Mesečno unapred za naredni mesec, ili ceo iznos unapred uz popust od 15%.</p></details>
+    <details><summary>Da li je grupa dovoljno lična za moj biznis?<span class="pm" aria-hidden="true"></span></summary><p>Jeste. Svako radi na svojoj mapi i svojim brojkama. Grupa ti daje ljude koji rešavaju iste probleme, a povratnu informaciju dobijaš na svoj biznis.</p></details>
+    <details><summary>Šta ako posle četiri meseca nismo gotovi?<span class="pm" aria-hidden="true"></span></summary><p>Četiri meseca su dovoljna da se postavi sistem za jedno usko grlo. Ako posle toga želiš da nastaviš na sledećem, to zajedno dogovaramo. Ništa se ne produžava samo od sebe.</p></details>
+    <details><summary>Kada se vide prvi rezultati?<span class="pm" aria-hidden="true"></span></summary><p>Posle prvog meseca znaš gde se gubi kapacitet i šta menjaš prvo. Od drugog meseca manje pitanja i odluka ide kroz tebe. Pomak u brojkama (kapacitet, čekanje, tvoji sati u operativi) obično se vidi za tri do četiri meseca, a kod većih promena u timu za šest do devet.</p></details>
+    <details><summary>Moram li da uvedem novi CRM ili neki drugi alat?<span class="pm" aria-hidden="true"></span></summary><p>Ne. Koristimo ono što imaš gde god može. Novi alat uvodimo samo kad se jasno isplati.</p></details>
+    <details><summary>Kako se plaća?<span class="pm" aria-hidden="true"></span></summary><p>Mesečno unapred za naredni mesec, ili ceo iznos unapred.</p></details>
   </div>
 </section>
 
@@ -329,7 +330,7 @@
         <p style="margin-top:14px">Pomažem vlasnicima digitalnih uslužnih biznisa da prime više klijenata bez proporcionalnog povećanja tima i da izađu iz operative.</p>
       </div>
       <div>
-        <h4>Saradnja</h4>
+        <h3>Saradnja</h3>
         <ul>
           <li><a href="mapa-uskih-grla">Mapa uskih grla</a></li>
           <li><a href="operativni-sistem-rasta">Operativni sistem rasta</a></li>
@@ -339,7 +340,7 @@
         </ul>
       </div>
       <div>
-        <h4>Besplatno</h4>
+        <h3>Besplatno</h3>
         <ul>
           <li><a href="faza">U kojoj je fazi tvoj biznis?</a></li>
           <li><a href="studija-slucaja">Studija slučaja</a></li>
@@ -350,15 +351,16 @@
         </ul>
       </div>
       <div>
-        <h4>Prati me</h4>
+        <h3>Prati me</h3>
         <ul><li><a href="https://www.youtube.com/@biz.systems" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/biznis.sistemi/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/in/stefanstojkovic" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:stef@futurist.coach">stef@futurist.coach</a></li></ul>
       </div>
     </div>
     <div class="dno">
-      <span>© 2026 Stefan Stojković · Futurist Systems</span>
+      <span>© <span class="god">2026</span> Stefan Stojković · Futurist Systems</span>
       <span><a href="privatnost">Politika privatnosti</a> · <a href="uslovi">Uslovi korišćenja</a></span>
     </div>
   </div>
+  <script>document.querySelectorAll('.god').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
 </footer>
 <div class="popup" id="popup" data-sekunde="20" data-kraj="1" role="dialog" aria-modal="true" aria-labelledby="popup-naslov" hidden>
   <div class="popup-kartica">
@@ -371,7 +373,12 @@
 </div>
 <script>
 (function(){var d=document.querySelector('.meni-dugme'),m=document.getElementById('meni');
-if(!d||!m)return;d.addEventListener('click',function(){var o=m.classList.toggle('otvoren');d.setAttribute('aria-expanded',o)});})();
+if(!d||!m)return;d.addEventListener('click',function(){var o=m.classList.toggle('otvoren');d.setAttribute('aria-expanded',o);d.setAttribute('aria-label',o?'Zatvori meni':'Otvori meni')});})();
+(function(){document.querySelectorAll('.klip-okvir').forEach(function(w){var v=w.querySelector('video'),b=w.querySelector('.klip-plej');if(!v||!b)return;
+b.addEventListener('click',function(){v.play();});
+v.addEventListener('play',function(){w.classList.add('igra');});
+v.addEventListener('pause',function(){w.classList.remove('igra');});
+v.addEventListener('ended',function(){w.classList.remove('igra');});});})();
 </script>
 <script>
 (function(){
