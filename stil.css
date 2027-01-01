@@ -622,10 +622,8 @@ p { margin: 0 0 1em; }
 @media (hover: hover) { .kretna.traka-ide { cursor: grab; } .kretna.traka-vuce { cursor: grabbing; user-select: none; } }
 
 
-/* Industrije: jedan red koji se sam pomera, tamni pojas cele širine ispod heroja */
-@media (max-width: 720px) { 
 /* Floumate: ikonica + natpis u istoj kartici kao ostali logoi */
-.kl-logo.kl-floumate { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 10px; }
+.kl-logo.kl-floumate { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: center; gap: 8px; padding: 12px 10px; }
 .kl-logo.kl-floumate img { width: 30px; height: 30px; max-width: none; max-height: none; flex: none; }
 .kl-fl-tekst { font-weight: 800; font-size: 1.05rem; letter-spacing: -.01em; color: var(--tekst); white-space: nowrap; }
 @media (max-width: 600px) { .kl-fl-tekst { font-size: .98rem; } .kl-logo.kl-floumate { gap: 7px; } }
