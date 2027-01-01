@@ -623,14 +623,7 @@ p { margin: 0 0 1em; }
 
 
 /* Industrije: jedan red koji se sam pomera, tamni pojas cele širine ispod heroja */
-.traka.ind-traka { padding: 16px 0; overflow: hidden; }
-.ind-red { display: flex; align-items: center; gap: 22px; padding-left: max(20px, calc((100% - var(--sirina)) / 2 + 20px)); }
-.ind-naslov { flex: none; white-space: nowrap; color: var(--tekst-svetli); }
-.ind-red .kretna { flex: 1 1 auto; min-width: 0; max-width: none; margin: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
-.ind-staza { display: flex; width: max-content; align-items: center; }
-.ind-st { display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; white-space: nowrap; }
-@media (max-width: 720px) { .ind-red { flex-direction: column; align-items: stretch; gap: 8px; padding-left: 0; } .ind-naslov { text-align: center; padding: 0 20px; } }
-
+@media (max-width: 720px) { 
 /* Floumate: ikonica + natpis u istoj kartici kao ostali logoi */
 .kl-logo.kl-floumate { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 10px; }
 .kl-logo.kl-floumate img { width: 30px; height: 30px; max-width: none; max-height: none; flex: none; }
@@ -645,3 +638,9 @@ main { overflow-x: clip; }
 .kl-logo.kl-veci { padding: 8px 10px; }
 .kl-logo.kl-veci img { max-height: 68px; }
 @media (max-width: 640px) { .kl-logo.kl-veci img { max-height: 58px; } }
+
+/* Industrije na O meni: statičan red teksta */
+.ind-tekst { margin-top: 22px; line-height: 1.9; }
+.ind-tekst .ind-naslov { color: var(--tekst-svetli); margin-right: 6px; }
+.ind-tekst b { color: #fff; white-space: nowrap; }
+.ind-tekst .tacka { color: var(--naglasak); margin: 0 6px; }
