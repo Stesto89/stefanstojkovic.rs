@@ -1,4 +1,5 @@
-/* stefanstojkovic.rs: zajednički stil */
+/* stefanstojkovic.rs: zajednički stil
+   Sistem izgleda: DESIGN.md (krem podloga, kartice bez senke, jedna boja za akciju). */
 :root {
   --crna: #1C1B1B;
   --crna-2: #252424;
@@ -14,9 +15,13 @@
   --linija: #E4DED5;
   --linija-tamna: #2C2C2C;
   --zelena: #2F8F5B;
-  --radius: 14px;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-lg: 20px;
   --sirina: 1160px;
-  --senka: 0 1px 2px rgba(0,0,0,.05), 0 8px 24px rgba(0,0,0,.06);
+  --senka: none; /* kartice bez senke, dubina iz smene boja */
+  --senka-lebdi: 0 10px 30px rgba(0,0,0,.12); /* samo za ono što lebdi */
+  --akcija: #B35A32; /* dugmad, linkovi i mali tekst u boji na svetlom */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -27,62 +32,69 @@ body {
   font-size: 17px;
   line-height: 1.65;
   color: var(--tekst);
-  background: var(--bela);
+  background: var(--krem);
 }
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
-h1, h2, h3, h4 { line-height: 1.15; margin: 0 0 .5em; letter-spacing: -0.02em; font-weight: 800; }
-h1 { font-size: clamp(2.2rem, 5.2vw, 3.9rem); }
-h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); }
-h3 { font-size: 1.25rem; letter-spacing: -0.01em; }
+h1, h2, h3, h4 { line-height: 1.12; margin: 0 0 .5em; letter-spacing: -0.02em; font-weight: 700; }
+h1 { font-size: clamp(2.5rem, 5.6vw, 4.25rem); line-height: 1.04; letter-spacing: -0.035em; }
+h2 { font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; letter-spacing: -0.03em; }
+h3 { font-size: 1.3rem; letter-spacing: -0.01em; line-height: 1.3; }
 p { margin: 0 0 1em; }
 .akcenat { color: var(--naglasak); }
 
 .kontejner { width: 100%; max-width: var(--sirina); margin: 0 auto; padding: 0 20px; }
 .uzak { max-width: 780px; }
-.sekcija { padding: 96px 0; }
+.sekcija { padding: 112px 0; }
+@media (max-width: 640px) { .sekcija { padding: 72px 0; } .sekcija.mala { padding: 52px 0; } }
 .sekcija.mala { padding: 64px 0; }
-.sekcija.krem { background: var(--krem); }
+.sekcija.krem { background: var(--bela); }
 .sekcija.tamna { background: var(--crna); color: var(--bela); }
 .sekcija.tamna p, .sekcija.tamna li { color: var(--tekst-svetli); }
-.sekcija.narandzasta { background: var(--narandzasta); color: var(--bela); }
+.sekcija.narandzasta { background: var(--narandzasta); color: var(--crna); }
+.sekcija.narandzasta h2, .sekcija.narandzasta h3, .sekcija.narandzasta p, .sekcija.narandzasta li { color: var(--crna); }
 .centar { text-align: center; }
 .centar .uvod { margin-left: auto; margin-right: auto; }
 
 .nadnaslov {
   display: inline-block;
-  font-size: .78rem;
-  font-weight: 800;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--naglasak);
-  margin-bottom: 14px;
+  font-size: .95rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--akcija);
+  margin-bottom: 16px;
 }
-.uvod { font-size: 1.15rem; color: var(--tekst-2); max-width: 680px; }
+.nadnaslov::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--narandzasta); margin-right: 10px; vertical-align: .12em; }
+.tamna .nadnaslov, .hero .nadnaslov { color: var(--naglasak); }
+.uvod { font-size: 1.2rem; font-weight: 500; line-height: 1.55; color: var(--tekst-2); max-width: 680px; }
 .tamna .uvod { color: var(--tekst-svetli); }
 
 /* Dugmad */
 .dugme {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-  padding: 16px 28px;
+  padding: 17px 30px;
+  min-height: 48px;
   border-radius: 999px;
-  font-weight: 800;
-  font-size: 1rem;
+  font-weight: 700;
+  font-size: 1.03rem;
   text-decoration: none;
-  border: 2px solid var(--narandzasta);
-  background: var(--narandzasta);
+  border: 2px solid var(--akcija);
+  background: var(--akcija);
   color: var(--bela);
   transition: background .15s, transform .15s;
   cursor: pointer;
   text-align: center;
 }
-.dugme:hover { background: var(--narandzasta-tamna); border-color: var(--narandzasta-tamna); transform: translateY(-1px); }
+.dugme:hover { background: var(--crna); border-color: var(--crna); transform: translateY(-1px); }
+.tamna .dugme:not(.obrubljeno):hover, .hero .dugme:not(.obrubljeno):hover, .zaglavlje .dugme:hover { background: var(--narandzasta); border-color: var(--narandzasta); }
 .dugme.obrubljeno { background: transparent; color: var(--tekst); border-color: var(--tekst); }
 .dugme.obrubljeno:hover { background: var(--tekst); color: var(--bela); }
-.tamna .dugme.obrubljeno, .narandzasta .dugme.obrubljeno, .hero .dugme.obrubljeno { color: var(--bela); border-color: var(--bela); }
+.tamna .dugme.obrubljeno, .hero .dugme.obrubljeno { color: var(--bela); border-color: var(--bela); }
+.narandzasta .dugme.obrubljeno { background: transparent; color: var(--crna); border-color: var(--crna); }
 .tamna .dugme.obrubljeno:hover, .narandzasta .dugme.obrubljeno:hover, .hero .dugme.obrubljeno:hover { background: var(--bela); color: var(--crna); }
-.narandzasta .dugme { background: var(--crna); border-color: var(--crna); }
+.narandzasta .dugme { background: var(--crna); border-color: var(--crna); color: var(--bela); }
 .narandzasta .dugme:hover { background: #111010; }
+.narandzasta .napomena-dugme { color: var(--crna); }
 .dugmad { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
 .centar .dugmad { justify-content: center; }
 .napomena-dugme { font-size: .9rem; color: var(--tekst-2); margin-top: 12px; }
@@ -126,14 +138,14 @@ p { margin: 0 0 1em; }
 .hero h1 { color: var(--bela); }
 .hero .uvod { color: var(--tekst-svetli); font-size: 1.2rem; }
 .hero-slika { position: relative; }
-.hero-slika img { border-radius: 20px; width: 100%; aspect-ratio: 1/1; object-fit: cover; }
+.hero-slika img { border-radius: var(--radius-lg); width: 100%; aspect-ratio: 1/1; object-fit: cover; }
 .hero-slika .oznaka {
   position: absolute; left: -18px; bottom: 28px;
   background: var(--bela); color: var(--tekst);
-  border-radius: 12px; padding: 14px 18px; box-shadow: var(--senka);
+  border-radius: 12px; padding: 14px 18px; box-shadow: var(--senka-lebdi);
   font-size: .9rem; line-height: 1.35; max-width: 250px;
 }
-.hero-slika .oznaka strong { display: block; font-size: 1.6rem; color: var(--naglasak); letter-spacing: -0.02em; }
+.hero-slika .oznaka strong { display: block; font-size: 1.6rem; color: var(--akcija); letter-spacing: -0.02em; }
 .hero-jednostavan { padding: 80px 0 72px; }
 .hero-jednostavan .kontejner { display: block; max-width: 900px; }
 
@@ -159,20 +171,21 @@ p { margin: 0 0 1em; }
 
 .kartica {
   background: var(--bela); border: 1px solid var(--linija); border-radius: var(--radius);
-  padding: 30px; box-shadow: var(--senka);
+  padding: 32px; box-shadow: none;
   display: flex; flex-direction: column;
 }
 .kartica p:last-child { margin-bottom: 0; }
 .tamna .kartica { background: var(--crna-2); border-color: var(--linija-tamna); box-shadow: none; }
 .tamna .kartica h3 { color: var(--bela); }
-.kartica .broj { font-size: .8rem; font-weight: 800; letter-spacing: .12em; color: var(--naglasak); text-transform: uppercase; margin-bottom: 10px; }
+.kartica .broj { font-size: .95rem; font-weight: 700; letter-spacing: 0; color: var(--tekst-2); margin-bottom: 10px; }
+.tamna .kartica .broj { color: var(--tekst-svetli); }
 .kartica .dugme { margin-top: auto; align-self: flex-start; }
 .kartica .gurni { margin-top: auto; padding-top: 18px; }
 .kartica.istaknuta { border: 2px solid var(--narandzasta); position: relative; }
 .kartica .etiketa {
   position: absolute; top: -13px; left: 26px;
-  background: var(--narandzasta); color: var(--bela);
-  font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+  background: var(--akcija); color: var(--bela);
+  font-size: .78rem; font-weight: 800; letter-spacing: .02em;
   padding: 4px 12px; border-radius: 999px;
 }
 .cena-linija { font-size: .92rem; color: var(--tekst-2); border-top: 1px solid var(--linija); padding-top: 14px; margin-top: 14px; }
@@ -193,8 +206,8 @@ p { margin: 0 0 1em; }
   background: var(--bela); border-left: 1px solid var(--linija);
   clip-path: polygon(0 0, 100% 0, 0 100%);
 }
-.misli .misao:nth-child(even) { background: var(--narandzasta); color: var(--bela); border-color: var(--narandzasta); border-radius: 20px 20px 6px 20px; }
-.misli .misao:nth-child(even)::after { left: auto; right: -1px; background: var(--narandzasta); border: 0; clip-path: polygon(0 0, 100% 0, 100% 100%); }
+.misli .misao:nth-child(even) { background: var(--crna); color: var(--bela); border-color: var(--crna); border-radius: 20px 20px 6px 20px; }
+.misli .misao:nth-child(even)::after { left: auto; right: -1px; background: var(--crna); border: 0; clip-path: polygon(0 0, 100% 0, 100% 100%); }
 
 .misao small { display: block; font-style: normal; font-size: .9rem; color: var(--tekst-2); margin-top: 8px; }
 
@@ -210,7 +223,7 @@ p { margin: 0 0 1em; }
 .lista li::before {
   content: ""; position: absolute; left: 0; top: .42em;
   width: 18px; height: 18px; border-radius: 50%;
-  background: var(--narandzasta) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat;
+  background: var(--zelena) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat;
 }
 .lista.ne li::before {
   background: var(--tekst-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center/10px no-repeat;
@@ -222,11 +235,12 @@ p { margin: 0 0 1em; }
 .korak { position: relative; padding: 30px; border-radius: var(--radius); background: var(--crna-2); border: 1px solid var(--linija-tamna); }
 .korak::before {
   counter-increment: korak; content: "0" counter(korak);
-  display: block; font-size: 2.4rem; font-weight: 800; color: var(--naglasak); margin-bottom: 10px; letter-spacing: -0.03em;
+  display: block; font-size: 1rem; font-weight: 700; color: var(--tekst-svetli); margin-bottom: 14px; letter-spacing: 0;
 }
 .korak h3 { color: var(--bela); }
 .korak p { color: var(--tekst-svetli); margin: 0; }
-.koraci.svetli .korak { background: var(--bela); border-color: var(--linija); box-shadow: var(--senka); }
+.koraci.svetli .korak { background: var(--bela); border-color: var(--linija); box-shadow: none; }
+.koraci.svetli .korak::before { color: var(--tekst-2); }
 .koraci.svetli .korak h3 { color: var(--tekst); }
 .koraci.svetli .korak p { color: var(--tekst-2); }
 @media (min-width: 901px) {
@@ -236,9 +250,10 @@ p { margin: 0 0 1em; }
 /* Pre → posle u tekstu */
 .pre-posle-traka { display: grid; grid-template-columns: repeat(auto-fit, minmax(95px, 1fr)); gap: 12px; margin: 4px 0 18px; }
 .pre-posle-traka div { background: var(--bela); border: 1px solid var(--linija); border-radius: 12px; padding: 14px 14px 12px; box-shadow: var(--senka); }
-.pre-posle-traka strong { display: block; font-size: 1.5rem; font-weight: 800; color: var(--naglasak); letter-spacing: -0.03em; line-height: 1.1; }
+.pre-posle-traka strong { display: block; font-size: 1.6rem; font-weight: 700; color: var(--akcija); letter-spacing: -0.03em; line-height: 1.1; }
 .pre-posle-traka span { display: block; font-size: .85rem; color: var(--tekst-2); margin-top: 4px; line-height: 1.35; }
 .tamna .pre-posle-traka div { background: var(--crna-2); border-color: var(--linija-tamna); box-shadow: none; }
+.tamna .pre-posle-traka strong { color: var(--naglasak); }
 .tamna .pre-posle-traka span { color: var(--tekst-svetli); }
 
 /* Meseci programa */
@@ -256,13 +271,13 @@ p { margin: 0 0 1em; }
 
 /* Rezultati */
 .rezultat { padding: 32px; }
-.rezultat .naslov-brojka { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 14px; }
+.rezultat .naslov-brojka { font-size: 1.45rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 14px; }
 .rezultat .foto { width: calc(100% + 64px); max-width: none; margin: -32px -32px 22px; aspect-ratio: 16/9; object-fit: cover; border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0; }
 .rezultat .ko { display: flex; align-items: center; gap: 14px; margin-top: auto; padding-top: 18px; border-top: 1px solid var(--linija); }
 .rezultat .ko img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
 .rezultat .ko strong { display: block; }
 .rezultat .ko span { font-size: .9rem; color: var(--tekst-2); }
-.zvezdice { color: var(--naglasak); letter-spacing: 2px; font-size: .95rem; margin-bottom: 10px; }
+.zvezdice { color: var(--narandzasta); letter-spacing: 2px; font-size: .95rem; margin-bottom: 10px; }
 .pre-posle { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 6px 0 14px; }
 .pre-posle div { background: var(--krem); border-radius: 10px; padding: 14px; font-size: .95rem; }
 .pre-posle b { display: block; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--tekst-2); margin-bottom: 4px; }
@@ -271,16 +286,17 @@ p { margin: 0 0 1em; }
 
 .poruke { columns: 3 280px; column-gap: 20px; }
 .poruke figure { break-inside: avoid; margin: 0 0 20px; }
-.poruke img { border-radius: 12px; box-shadow: var(--senka); }
+.poruke img { border-radius: 12px; border: 1px solid var(--linija); }
 .poruke figcaption { font-size: .88rem; color: var(--tekst-2); padding: 8px 4px 0; }
 
 /* Brojke */
 .brojke { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 @media (max-width: 900px) { .brojke { grid-template-columns: 1fr 1fr; } }
 .brojka { padding: 24px; border-radius: var(--radius); background: var(--crna-2); border: 1px solid var(--linija-tamna); }
-.brojka strong { display: block; font-size: 2rem; font-weight: 800; color: var(--naglasak); letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 6px; }
+.brojka strong { display: block; font-size: clamp(2.2rem, 3.6vw, 3rem); font-weight: 700; color: var(--naglasak); letter-spacing: -0.04em; line-height: 1; margin-bottom: 12px; }
 .brojka span { font-size: .93rem; color: var(--tekst-svetli); line-height: 1.45; display: block; }
-.krem .brojka, .sekcija:not(.tamna) .brojka { background: var(--bela); border-color: var(--linija); box-shadow: var(--senka); }
+.krem .brojka, .sekcija:not(.tamna) .brojka { background: var(--bela); border-color: var(--linija); box-shadow: none; }
+.sekcija:not(.tamna) .brojka strong { color: var(--akcija); }
 .sekcija:not(.tamna) .brojka span { color: var(--tekst-2); }
 
 /* Računica */
@@ -325,7 +341,7 @@ p { margin: 0 0 1em; }
   font-size: .95rem;
 }
 .ugradnja strong { display: block; color: var(--tekst); margin-bottom: 6px; }
-.video { position: relative; aspect-ratio: 16/9; border-radius: 16px; overflow: hidden; background: #000; box-shadow: var(--senka); }
+.video { position: relative; aspect-ratio: 16/9; border-radius: var(--radius); overflow: hidden; background: #000; box-shadow: var(--senka); }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
 /* Priča (O meni) */
@@ -401,7 +417,7 @@ p { margin: 0 0 1em; }
 .yt-telo p { margin: 0; font-size: .95rem; color: var(--tekst-2); }
 .yt-dobijas b { color: var(--tekst); }
 .yt-linkovi { margin-top: auto; padding-top: 6px; display: flex; flex-direction: column; gap: 6px; }
-.yt-cta { font-weight: 700; color: var(--narandzasta); text-decoration: none; font-size: .95rem; }
+.yt-cta { font-weight: 700; color: var(--akcija); text-decoration: none; font-size: .95rem; }
 .yt-cta:hover { text-decoration: underline; }
 
 /* Traka sa osnovnim informacijama ispod hero dela */
@@ -561,3 +577,11 @@ p { margin: 0 0 1em; }
 
 .clanak .clanak-slika { margin: 32px 0; }
 .clanak .clanak-slika img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
+
+/* Kartica u beloj traci dobija krem pozadinu da se odvoji */
+.sekcija.krem .kartica:not(.istaknuta) { background: var(--krem); border-color: var(--linija); }
+@media (max-width: 640px) { .kartica { padding: 24px; } }
+.link-strelica { font-weight: 700; color: var(--akcija); text-decoration: none; }
+.link-strelica::after { content: " →"; }
+.link-strelica:hover { text-decoration: underline; text-underline-offset: 3px; }
+.tamna .link-strelica { color: var(--naglasak); }
