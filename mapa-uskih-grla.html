@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798842386">
+<link rel="stylesheet" href="stil.css?v=1798843308">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -58,12 +58,24 @@
 </div>
 
 <section class="sekcija krem">
-  <div class="kontejner uzak">
-    <span class="nadnaslov">Zašto prvo mapa</span>
-    <h2>Svi u firmi znaju da nešto ne radi. Retko ko zna šta tačno.</h2>
-    <p class="uvod">Vlasnik misli da je problem u ljudima. Tim misli da je problem u klijentima. Klijenti misle da je firma spora. Dok se ceo tok ne vidi na jednom mestu, svako popravlja svoj deo, a posao i dalje čeka na istim mestima.</p>
-    <p>Na radionici to postaje vidljivo za jedan dan. Vidi se koliko traje svaki korak, koliko posao stoji između koraka i koliko toga prolazi kroz tebe. Kad se to vidi, odluka šta raditi prvo postaje mnogo lakša.</p>
-    <p>Zato prvo tražimo šta ograničava ceo sistem. Tek kad to znamo, vidi se da li više klijenata, nova usluga ili više marketinga zaista donose profit, ili samo dodaju posao timu koji već ne stiže.</p>
+  <div class="kontejner">
+    <div class="uzak">
+      <span class="nadnaslov">Zašto prvo mapa</span>
+      <h2>Svi u firmi znaju da nešto ne radi. Retko ko zna šta tačno.</h2>
+    </div>
+    <div class="uglovi">
+      <div class="ugao"><span class="ugao-ko">Vlasnik</span><p>„Problem je u ljudima.”</p></div>
+      <div class="ugao"><span class="ugao-ko">Tim</span><p>„Problem je u klijentima.”</p></div>
+      <div class="ugao"><span class="ugao-ko">Klijenti</span><p>„Firma je spora.”</p></div>
+    </div>
+    <div class="ugao-strelice" aria-hidden="true"><span>↓</span><span>↓</span><span>↓</span></div>
+    <figure class="mapa-primer ugao-mapa">
+      <a href="img/mapa-primer.jpg" class="uvecaj" aria-label="Uvećaj mapu"><img src="img/mapa-primer.jpg" alt="Primer mape u bojama sa radionice, na kojoj se tri ugla gledanja vide na jednom mestu" loading="lazy" width="2000" height="1125"></a>
+      <figcaption>Na mapi se sva tri ugla vide na jednom mestu. Klikni za punu veličinu.</figcaption>
+    </figure>
+    <div class="uzak">
+      <p>Na radionici se za jedan dan vidi koliko traje svaki korak, koliko posao stoji između koraka i koliko toga prolazi kroz tebe. Tek tada se vidi šta ograničava ceo sistem i da li više klijenata, nova usluga ili više marketinga zaista donose profit, ili samo dodaju posao timu koji već ne stiže.</p>
+    </div>
   </div>
 </section>
 
@@ -107,28 +119,25 @@
 .isplativost-okvir p{margin:0;color:var(--tekst-2)}
 </style>
 <section class="sekcija" id="sta-dobijas">
-  <div class="kontejner split">
-    <div>
+  <div class="kontejner">
+    <div class="centar" style="margin-bottom:36px">
       <span class="nadnaslov">Šta dobijaš</span>
       <h2>Plan rasta sa brojkama za tvoj biznis</h2>
-      <p>Posle dve nedelje imaš brojke i mapu, pa odluke donosiš na osnovu brojki iz svoje firme.</p>
-      <ul class="lista">
-        <li>Mapu celog sistema: drvo ciljeva, mapu isporuke (od upita do preporuke) i mapu kanala preko kojih dolaze klijenti, sa označenim mestima gde posao zapinje</li>
-        <li>Merenje: koliko traje svaki korak i koliko posao čeka između koraka</li>
-        <li><strong>Tačnu isplativost svake usluge</strong>, ako imaš više vrsta usluga: koliko svaka od njih stvarno donosi</li>
-        <li>Koja usluga ti trenutno donosi najviše novca i na koju treba da se fokusiraš</li>
-        <li>Jedno usko grlo, sa objašnjenjem zašto baš ono</li>
-        <li>Gde se zahtevi u firmi sudaraju i zašto dosadašnji potezi nisu dali efekat koji si očekivao</li>
-        <li>Tri prioriteta: šta prvo da uradiš da se smire novac i tim, sa drugom opcijom za svaki</li>
-        <li>Za svaki prioritet korake: šta, kojim redom i po čemu ćeš znati da radi</li>
-        <li>Šta svaka odluka donosi, a šta košta, za 1, 3 i 6 meseci</li>
-        <li>Spisak onoga što sada ne radiš, da tim ne radi deset stvari odjednom</li>
-        <li>Šta da počneš da pratiš odmah: kanale, profit po usluzi i prodajni tok</li>
-      </ul>
-      <p class="napomena-plan">Plan ti kaže šta da radiš i kojim redom. Nije priručnik za sprovođenje svakog koraka.</p>
-      <div class="isplativost-okvir"><strong>Na koju uslugu da se fokusiraš?</strong><p>Ako radiš više vrsta usluga, za svaku posebno računamo tačnu isplativost. Tako vidiš koja ti trenutno donosi najviše novca, a koja troši vreme tima a malo vraća. Plan rasta se onda gradi oko usluge na koju vredi da se fokusiraš.</p></div>
+      <p class="uvod">Posle dve nedelje imaš brojke i mapu, pa odluke donosiš na osnovu brojki iz svoje firme.</p>
     </div>
-    <div><figure class="klip uspravan"><video controls preload="none" playsinline poster="video/floumate-radionica.jpg?v=1793816320"><source src="video/floumate-radionica.mp4?v=1794349691" type="video/mp4"></video><figcaption><strong>Radionica sa Floumate timom</strong>Od ulaska u prostoriju do Dušanove računice posle: kako izgleda dan mapiranja.</figcaption></figure></div>
+    <div class="mreza dve dobijas">
+      <div class="kartica"><span class="ik-krug"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg></span><h3>Mapa</h3><ul class="lista"><li>Mapu celog sistema: drvo ciljeva, mapu isporuke (od upita do preporuke) i mapu kanala preko kojih dolaze klijenti, sa označenim mestima gde posao zapinje</li><li>Merenje: koliko traje svaki korak i koliko posao čeka između koraka</li><li>Gde se zahtevi u firmi sudaraju i zašto dosadašnji potezi nisu dali efekat koji si očekivao</li></ul></div>
+      <div class="kartica"><span class="ik-krug"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21v-8M12 21V4M18 21V9"/></svg></span><h3>Brojke</h3><ul class="lista"><li><strong>Tačnu isplativost svake usluge</strong>, ako imaš više vrsta usluga: koliko svaka od njih stvarno donosi</li><li>Koja usluga ti trenutno donosi najviše novca i na koju treba da se fokusiraš</li><li>Šta da počneš da pratiš odmah: kanale, profit po usluzi i prodajni tok</li></ul></div>
+      <div class="kartica"><span class="ik-krug"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3>Odluka</h3><ul class="lista"><li>Jedno usko grlo, sa objašnjenjem zašto baš ono</li><li>Tri prioriteta: šta prvo da uradiš da se smire novac i tim, sa drugom opcijom za svaki</li><li>Spisak onoga što sada ne radiš, da tim ne radi deset stvari odjednom</li></ul></div>
+      <div class="kartica"><span class="ik-krug"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1.5 1.5L7.5 4.5M3.5 12l1.5 1.5 2.5-3M3.5 18l1.5 1.5 2.5-3"/></svg></span><h3>Plan</h3><ul class="lista"><li>Za svaki prioritet korake: šta, kojim redom i po čemu ćeš znati da radi</li><li>Šta svaka odluka donosi, a šta košta, za 1, 3 i 6 meseci</li></ul></div>
+    </div>
+    <div class="split" style="margin-top:44px">
+      <div>
+        <p class="napomena-plan">Plan ti kaže šta da radiš i kojim redom. Nije priručnik za sprovođenje svakog koraka.</p>
+        <div class="isplativost-okvir"><strong>Na koju uslugu da se fokusiraš?</strong><p>Ako radiš više vrsta usluga, za svaku posebno računamo tačnu isplativost. Tako vidiš koja ti trenutno donosi najviše novca, a koja troši vreme tima a malo vraća. Plan rasta se onda gradi oko usluge na koju vredi da se fokusiraš.</p></div>
+      </div>
+      <div><figure class="klip uspravan"><video controls preload="none" playsinline poster="video/floumate-radionica.jpg?v=1793816320"><source src="video/floumate-radionica.mp4?v=1794349691" type="video/mp4"></video><figcaption><strong>Radionica sa Floumate timom</strong>Od ulaska u prostoriju do Dušanove računice posle: kako izgleda dan mapiranja.</figcaption></figure></div>
+    </div>
   </div>
 </section>
 

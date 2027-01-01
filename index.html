@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798842386">
+<link rel="stylesheet" href="stil.css?v=1798843308">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -38,9 +38,9 @@
       <div class="dugmad">
         <a class="dugme" href="poziv">Zakaži besplatan poziv</a>
       </div>
-      <p class="pet-oznaka">Organizacija · Sistem · Procesi · AI · Automatizacije</p>
+      <ul class="cipovi" aria-label="Oblasti rada"><li>Organizacija</li><li>Sistem</li><li>Procesi</li><li>AI</li><li>Automatizacije</li></ul>
     </div>
-    <div class="hero-slika">
+    <div class="hero-slika kadar-43">
       <img src="img/stefan-hero.jpg" alt="Stefan Stojković na radionici" width="1000" height="1000">
     </div>
   </div>
@@ -75,42 +75,21 @@
       <h2>Novi čovek neće automatski rešiti problem kapaciteta.</h2>
       <p class="uvod">Ako posao čeka tebe, novi čovek će čekati zajedno sa ostalima. Prvo treba videti gde se kapacitet gubi: u čekanju između koraka, u doradama, u odlukama koje samo ti možeš da doneseš.</p>
     </div>
-    <div class="racunica" style="margin-top:40px">
-      <div class="strana">
-        <p style="margin-bottom:6px">Novi zaposleni, 4 meseca</p>
-        <div class="iznos">6.000 €</div>
-        <p style="margin:6px 0 0">1.500 € mesečno, pre nego što znaš da li je problem uopšte bio u broju ljudi.</p>
+    <div class="plate" style="margin-top:40px">
+      <div class="plate-red">
+        <div class="plate-naslov">Novi zaposleni, 4 meseca</div>
+        <div class="plate-blokovi" aria-hidden="true"><span>1.500 €</span><span>1.500 €</span><span>1.500 €</span><span>1.500 €</span></div>
+        <div class="plate-zbir">6.000 €</div>
+        <p class="plate-opis">1.500 € mesečno, pre nego što znaš da li je problem uopšte bio u broju ljudi.</p>
       </div>
-      <div class="vs">ili</div>
-      <div class="strana dobra">
-        <p style="margin-bottom:6px">Mapa uskih grla, koja može da ti uštedi 6.000 € za novog zaposlenog</p>
-        <div class="iznos">manje od 1 plate</div>
-        <p style="margin:6px 0 0">Jedan dan radionice. Vidiš gde posao čeka, šta je usko grlo i koji su prvi potezi za narednih 6 do 9 meseci.</p>
+      <div class="plate-red dobra">
+        <div class="plate-naslov">Mapa uskih grla, koja može da ti uštedi 6.000 € za novog zaposlenog</div>
+        <div class="plate-blokovi" aria-hidden="true"><span class="nepun">&nbsp;</span></div>
+        <div class="plate-zbir">manje od 1 plate</div>
+        <p class="plate-opis">Jedan dan radionice. Vidiš gde posao čeka, šta je usko grlo i koji su prvi potezi za narednih 6 do 9 meseci.</p>
       </div>
     </div>
     <p style="margin-top:24px;font-size:.95rem">Ovu računicu je napravio Dušan iz Floumate-a, agencije za automatizacije. Posle radionice je zaključio da mu novi čovek ne treba i primio je dva nova klijenta sa istim timom.</p>
-  </div>
-</section>
-
-<section class="sekcija">
-  <div class="kontejner">
-    <span class="nadnaslov">Kako radim</span>
-    <h2>Prvo mapa. Pa jedno usko grlo. Pa sistem.</h2>
-    <p class="uvod" style="margin-bottom:40px">Krećem od toga kako posao stvarno teče kroz tvoje ljude, od prvog upita do preporuke. Alat biramo posle.</p>
-    <div class="koraci svetli">
-      <div class="korak">
-        <h3>Mapa celog toka</h3>
-        <p>Mapiramo korake, uloge, alate i probleme. Merimo koliko koji korak traje i koliko posao čeka između njih. Vidi se i šta sve prolazi kroz tebe.</p>
-      </div>
-      <div class="korak">
-        <h3>Jedno usko grlo, tri prioriteta</h3>
-        <p>Od svih problema biramo onaj koji drži sve ostale. Dobijaš Plan rasta za 6 do 9 meseci: tri prioriteta i spisak onoga što sada ne radiš.</p>
-      </div>
-      <div class="korak">
-        <h3>Sistem koji tim drži</h3>
-        <p>Pravila isporuke, jasne odgovornosti, granice odluka, alati i automatizacije tamo gde proces već radi. Plus nedeljno praćenje, da promena ne stane posle šest nedelja.</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -121,7 +100,17 @@
       <h2>Uvek počinjemo mapom. Posle biraš ko sprovodi.</h2>
       <p class="uvod">Bez mape nema plana koji ima smisla. Kad je mapa gotova, sistem postavljaš ti uz moje vođenje, ili ga postavlja moj tim sa tvojim ljudima.</p>
     </div>
-    <div class="mreza tri" style="margin-top:44px">
+    <div class="put" role="group" aria-label="Put: mapa uskih grla, usko grlo i tri prioriteta, pa grupa ili 1:1">
+      <div class="put-cvor"><span class="put-broj">1</span><strong>Mapa uskih grla</strong><small>1 dan</small></div>
+      <span class="put-strelica" aria-hidden="true">→</span>
+      <div class="put-cvor"><span class="put-broj">2</span><strong>Usko grlo + 3 prioriteta</strong><small>Plan rasta</small></div>
+      <span class="put-strelica" aria-hidden="true">→</span>
+      <div class="put-racva">
+        <div class="put-grana"><strong>Grupa</strong><small>sprovodiš ti · 4 meseca</small></div>
+        <div class="put-grana"><strong>1:1</strong><small>sprovodi moj tim · ~6 meseci</small></div>
+      </div>
+    </div>
+    <div class="mreza tri" style="margin-top:32px">
       <div class="kartica">
         <div class="broj">1 · Uvek prvo</div>
         <h3>Mapa uskih grla</h3>
@@ -162,7 +151,11 @@
       <div><figure class="klip uspravan"><div class="klip-okvir"><video controls preload="none" playsinline poster="video/autoritet.jpg?v=1798839020"><source src="video/autoritet.mp4?v=1794349691" type="video/mp4"></video><button class="klip-plej" type="button" aria-label="Pusti video: U poslednje tri godine radili smo sa tridesetak timova"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#E36B2F"/><path d="M32 24l26 16-26 16z" fill="#fff"/></svg></button></div><figcaption><strong>U poslednje tri godine radili smo sa tridesetak timova</strong>Srbija, Amerika, Nemačka, Švajcarska. I šta kažu vlasnici posle rada.</figcaption></figure></div>
       <div>
         <h3>Pusti ih da ti kažu sami</h3>
-        <p>Patrick iz američke agencije je vratio svoje vreme kao osnivač. Dušan iz Floumate-a je posle prvih promena odmah video pomak. Zerina sada ima koga da pozove kad zapne, umesto da sama luta.</p>
+        <ul class="glasovi">
+          <li><img src="img/patrick.jpg" alt="Patrick Burns" width="56" height="56"><div><strong>Patrick Burns</strong><span>Američka agencija: vratio je svoje vreme kao osnivač.</span></div></li>
+          <li><img src="img/dusan.jpg" alt="Dušan Kocić" width="56" height="56"><div><strong>Dušan Kocić, Floumate</strong><span>Posle prvih promena odmah je video pomak.</span></div></li>
+          <li><span class="glas-logo"><img src="img/klijenti/zerina-zinger.jpg" alt="Zerina Zinger" width="56" height="56"></span><div><strong>Zerina Zinger</strong><span>Sada ima koga da pozove kad zapne, umesto da sama luta.</span></div></li>
+        </ul>
         <p>Isti princip se ponavljao i u maloj agenciji i u velikom timu: posao čeka tamo gde je loše postavljen, koliko god ljudi da imaš.</p>
         <div class="dugmad"><a class="dugme obrubljeno" href="rezultati">Svi rezultati i video preporuke</a></div>
       </div>
