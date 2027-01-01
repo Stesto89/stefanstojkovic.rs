@@ -602,9 +602,6 @@ p { margin: 0 0 1em; }
 .meni-dugme[aria-expanded="true"] .ikona-meni { display: none; }
 
 /* Logotipi: Apokrifi ispunjava karticu; na telefonu jedan red koji se pomera vodoravno */
-.kl-logo.kl-veliki { padding: 0; overflow: hidden; background: #223040; }
-.kl-logo.kl-veliki img { max-width: none; max-height: none; width: 96px; height: 96px; }
-@media (max-width: 600px) { .kl-logo.kl-veliki img { width: 88px; height: 88px; } }
 @media (max-width: 600px) {
   .kl-firme { gap: 12px; }
   .kl-firme li { flex: 0 0 132px; }
@@ -640,3 +637,6 @@ p { margin: 0 0 1em; }
 .kl-fl-tekst { font-weight: 800; font-size: 1.05rem; letter-spacing: -.01em; color: var(--tekst); white-space: nowrap; }
 @media (max-width: 600px) { .kl-fl-tekst { font-size: .98rem; } .kl-logo.kl-floumate { gap: 7px; } }
 
+/* Logo traka preko cele širine, ivice nestaju u boju sekcije */
+.kretna.kretna-siroka { width: 100vw; max-width: none; margin-left: calc(50% - 50vw); margin-right: 0; }
+main { overflow-x: clip; }
