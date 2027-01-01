@@ -640,3 +640,8 @@ p { margin: 0 0 1em; }
 /* Logo traka preko cele širine, ivice nestaju u boju sekcije */
 .kretna.kretna-siroka { width: 100vw; max-width: none; margin-left: calc(50% - 50vw); margin-right: 0; }
 main { overflow-x: clip; }
+
+/* Logoi sa puno praznog prostora: veći, da imaju istu težinu kao ostali */
+.kl-logo.kl-veci { padding: 8px 10px; }
+.kl-logo.kl-veci img { max-height: 68px; }
+@media (max-width: 640px) { .kl-logo.kl-veci img { max-height: 58px; } }
