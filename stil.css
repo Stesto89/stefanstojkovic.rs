@@ -742,7 +742,7 @@ main { overflow-x: clip; }
 .ugao-ko { display: block; font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--akcija); margin-bottom: 8px; }
 .ugao p { margin: 0; font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1.3; }
 .ugao-strelice { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: center; color: var(--narandzasta); font-size: 2rem; font-weight: 700; line-height: 1.3; margin: 6px 0 8px; }
-.ugao-mapa { max-width: 860px; margin: 0 auto 36px; }
+.ugao-strelice + .uzak { margin-top: 8px; }
 @media (max-width: 760px) {
   .uglovi { grid-template-columns: 1fr; gap: 12px; }
   .ugao-strelice { grid-template-columns: 1fr; }
