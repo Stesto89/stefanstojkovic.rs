@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798839110">
+<link rel="stylesheet" href="stil.css?v=1798839782">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -151,15 +151,12 @@
 @media (max-width:640px){.mokra{grid-template-columns:1fr;gap:8px}}
 .forma-gost{background:var(--bela);border-radius:var(--radius);box-shadow:var(--senka);padding:10px;margin-top:28px}
 .konf-naslov{font-size:1.3rem;margin:48px 0 16px}
-.konf-traka{overflow:hidden;container-type:inline-size;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
-.konf-kartice{display:flex;width:max-content;animation:konf-traka 75s linear infinite}
-.konf-traka:hover .konf-kartice{animation-play-state:paused}
+.konf-traka{container-type:inline-size;max-width:none}
+.konf-kartice{display:flex;width:max-content}
 .konf-kartice figure{margin:0;flex:0 0 calc(100cqw / 4);box-sizing:border-box;padding:0 9px 12px}
 .konf-kartice img{width:100%;aspect-ratio:1/1;object-fit:contain;background:var(--krem);border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.08)}
 .konf-kartice figcaption{font-size:.88rem;color:var(--tekst-2);margin-top:8px;line-height:1.35}
-@keyframes konf-traka{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (max-width:640px){.konf-kartice figure{flex-basis:100cqw;padding:0 14px 12px}.konf-kartice{animation-duration:90s}}
-@media (prefers-reduced-motion:reduce){.konf-traka{overflow-x:auto}.konf-kartice{animation:none}}
+@media (max-width:640px){.konf-kartice figure{flex-basis:100cqw;padding:0 14px 12px}}
 </style>
 
 <section class="hero pr-hero">
@@ -284,7 +281,7 @@
       </article>
     </div>
     <h3 class="konf-naslov">Najave sa konferencija</h3>
-    <div class="konf-traka">
+    <div class="konf-traka traka" data-traka="32" tabindex="0" role="region" aria-label="Najave sa konferencija, traka se može pomerati prstom ili mišem">
       <div class="konf-kartice">
         <figure><img src="img/konferencije/rsg-balkans-2023.jpg" alt="Najava: Regional Scrum Gathering Balkans 2023"><figcaption>Regional Scrum Gathering Balkans 2023</figcaption></figure>
         <figure><img src="img/konferencije/abe-2024.jpg" alt="Najava: AgileByExample 2024, Poljska"><figcaption>AgileByExample 2024, Poljska</figcaption></figure>
@@ -301,21 +298,6 @@
         <figure><img src="img/konferencije/osms-2025-predavanje.jpg" alt="Najava: Online Scrum Master Summit: Work Smarter, Not Harder"><figcaption>Online Scrum Master Summit: Work Smarter, Not Harder</figcaption></figure>
         <figure><img src="img/konferencije/factory-kongres-2025.jpg" alt="Najava: 7. Factory kongres 2025, Beograd"><figcaption>7. Factory kongres 2025, Beograd</figcaption></figure>
         <figure><img src="img/konferencije/mentor-the-young.jpg" alt="Najava: Mentor the Young: Temelji jakog tima"><figcaption>Mentor the Young: Temelji jakog tima</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/rsg-balkans-2023.jpg" alt="" data-a="Regional Scrum Gathering Balkans 2023"><figcaption>Regional Scrum Gathering Balkans 2023</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/abe-2024.jpg" alt="" data-a="AgileByExample 2024, Poljska"><figcaption>AgileByExample 2024, Poljska</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/osms-2025.jpg" alt="" data-a="Online Scrum Master Summit 2025"><figcaption>Online Scrum Master Summit 2025</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/change-days-2024.jpg" alt="" data-a="Australasian Change Days 2024"><figcaption>Australasian Change Days 2024</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/bosnia-agile-day-2024.jpg" alt="" data-a="Bosnia Agile Day 2024"><figcaption>Bosnia Agile Day 2024</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/tetris-talks.jpg" alt="" data-a="Talks &amp; Cocktails: Tetris Block Puzzle, Beograd"><figcaption>Talks &amp; Cocktails: Tetris Block Puzzle, Beograd</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/rsg-2024.jpg" alt="" data-a="Regional Scrum Gathering 2024, Beograd"><figcaption>Regional Scrum Gathering 2024, Beograd</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/gdg-science-of-leadership-2025.jpg" alt="" data-a="The Science of Leadership 2025, Beograd"><figcaption>The Science of Leadership 2025, Beograd</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/agile-playground-2024.jpg" alt="" data-a="Agile Playground, 2024"><figcaption>Agile Playground, 2024</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/scrumimpulz-2025.jpg" alt="" data-a="ScrumImpulz 2025, Slovačka"><figcaption>ScrumImpulz 2025, Slovačka</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/lean-humanitarna-radionica.jpg" alt="" data-a="Humanitarna radionica: Lean upravljanje promenama"><figcaption>Humanitarna radionica: Lean upravljanje promenama</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/ino30na-2025.jpg" alt="" data-a="INO.30NA 2025, ICT Hub"><figcaption>INO.30NA 2025, ICT Hub</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/osms-2025-predavanje.jpg" alt="" data-a="Online Scrum Master Summit: Work Smarter, Not Harder"><figcaption>Online Scrum Master Summit: Work Smarter, Not Harder</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/factory-kongres-2025.jpg" alt="" data-a="7. Factory kongres 2025, Beograd"><figcaption>7. Factory kongres 2025, Beograd</figcaption></figure>
-        <figure aria-hidden="true"><img src="img/konferencije/mentor-the-young.jpg" alt="" data-a="Mentor the Young: Temelji jakog tima"><figcaption>Mentor the Young: Temelji jakog tima</figcaption></figure>
       </div>
     </div>
     <div class="gost-cta"><a class="dugme" href="#poziv-gostovanje">Pozovi me da gostujem</a><span>Popuni kratku formu i naš tim će ti se javiti.</span></div>
@@ -632,6 +614,65 @@ b.addEventListener('click',function(){v.play();});
 v.addEventListener('play',function(){w.classList.add('igra');});
 v.addEventListener('pause',function(){w.classList.remove('igra');});
 v.addEventListener('ended',function(){w.classList.remove('igra');});});})();
+</script>
+<script>
+(function(){
+var kutije=document.querySelectorAll('[data-traka]');if(!kutije.length)return;
+var manje=window.matchMedia('(prefers-reduced-motion: reduce)');
+kutije.forEach(function(box){
+  var staza=box.firstElementChild;if(!staza)return;
+  var stavke=[].slice.call(staza.children);if(!stavke.length)return;
+  var brzina=+box.getAttribute('data-traka')||28;
+  var W=0,pos=0,zapisano=-1,poslednje=0,mirujeDo=0,drzi=false,mis=false,fokus=false,vidljivo=true,vuce=null,raf=0;
+  function ocisti(){[].slice.call(staza.querySelectorAll('.traka-klon')).forEach(function(k){k.remove();});}
+  function napravi(){
+    ocisti();W=0;
+    if(manje.matches){box.classList.remove('traka-ide');return;}
+    var prva=stavke[0].cloneNode(true);prva.classList.add('traka-klon');staza.appendChild(prva);
+    W=prva.offsetLeft-stavke[0].offsetLeft;prva.remove();
+    if(W<40)return;
+    var n=Math.ceil(box.clientWidth/W)+3;
+    for(var s=1;s<n;s++){stavke.forEach(function(e){var c=e.cloneNode(true);c.classList.add('traka-klon');c.setAttribute('aria-hidden','true');
+      [].slice.call(c.querySelectorAll('a,button,input,select,textarea,[tabindex]')).forEach(function(x){x.setAttribute('tabindex','-1');});staza.appendChild(c);});}
+    box.classList.add('traka-ide');
+    pos=W+((pos%W)+W)%W;pisi(pos);
+  }
+  function pisi(v){zapisano=v;box.scrollLeft=v;}
+  function stoji(){return drzi||mis||fokus||!vidljivo||document.hidden||performance.now()<mirujeDo;}
+  function tik(t){
+    raf=requestAnimationFrame(tik);
+    var dt=Math.min(t-poslednje,64)/1000;poslednje=t;
+    if(!W||manje.matches)return;
+    var sl=box.scrollLeft;if(Math.abs(sl-zapisano)>2){cekaj(3000);pos=sl;zapisano=sl;if(sl>=2.5*W)pisi(pos=sl-W);else if(sl<0.5*W)pisi(pos=sl+W);return;}
+    if(stoji())return;
+    pos+=brzina*dt;if(pos>=2*W)pos-=W;pisi(pos);
+  }
+  function cekaj(ms){mirujeDo=Math.max(mirujeDo,performance.now()+ms);}
+  box.addEventListener('scroll',function(){
+    if(!W)return;var sl=box.scrollLeft;
+    if(Math.abs(sl-zapisano)>2){cekaj(3000);pos=sl;}
+    if(sl>=2.5*W)pisi(pos=sl-W);else if(sl<0.5*W)pisi(pos=sl+W);
+  },{passive:true});
+  box.addEventListener('pointerenter',function(e){if(e.pointerType!=='touch')mis=true;});
+  box.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch'){mis=false;cekaj(1000);}});
+  box.addEventListener('pointerdown',function(e){drzi=true;pos=box.scrollLeft;
+    if(e.pointerType==='mouse'&&e.button===0)vuce={x:e.clientX,sl:box.scrollLeft,on:false,id:e.pointerId};});
+  box.addEventListener('pointermove',function(e){if(!vuce||e.pointerId!==vuce.id)return;var dx=e.clientX-vuce.x;
+    if(!vuce.on&&Math.abs(dx)>4){vuce.on=true;box.classList.add('traka-vuce');try{box.setPointerCapture(e.pointerId);}catch(x){}}
+    if(vuce.on)box.scrollLeft=vuce.sl-dx;});
+  function pusti(){drzi=false;vuce=null;box.classList.remove('traka-vuce');cekaj(3000);pos=box.scrollLeft;}
+  box.addEventListener('pointerup',pusti);box.addEventListener('pointercancel',pusti);
+  box.addEventListener('dragstart',function(e){e.preventDefault();});
+  box.addEventListener('wheel',function(){cekaj(3000);},{passive:true});
+  box.addEventListener('focusin',function(){fokus=true;});
+  box.addEventListener('focusout',function(){fokus=false;cekaj(1000);});
+  box.addEventListener('keydown',function(){cekaj(3000);});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(z){vidljivo=z[0].isIntersecting;}).observe(box);
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(napravi,150);});
+  manje.addEventListener&&manje.addEventListener('change',napravi);
+  napravi();raf=requestAnimationFrame(tik);
+});
+})();
 </script>
 
 </body>

@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stil.css?v=1798839110">
+<link rel="stylesheet" href="stil.css?v=1798839782">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1B1B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23D47040' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -39,7 +39,7 @@
 
 <section class="sekcija mala">
   <div class="kontejner">
-    <h2 class="kl-naslov">Firme sa kojima sam radio</h2><ul class="kl-firme"><li><span class="kl-logo"><img src="img/klijenti/caplugs.webp" alt="Caplugs" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/yazaki.svg" alt="Yazaki Europe" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/gomex.webp" alt="Gomex" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/mad-head-games.webp" alt="Mad Head Games" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/playstudios.svg" alt="playStudios" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/patrick-burns.webp" alt="Patrick Burns Co." loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/qualiteh.webp" alt="Qualiteh" loading="lazy"></span></li><li><span class="kl-logo kl-veliki"><img src="img/klijenti/apokrifi.webp" alt="Apokrifi" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/otvori-llc.webp" alt="Otvori LLC" loading="lazy"></span></li><li><span class="kl-logo kl-tekst">Floumate</span></li><li><span class="kl-logo"><img src="img/klijenti/goluxland.webp" alt="Goluxland" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/zerina-zinger.jpg" alt="Zerina Zinger" loading="lazy"></span></li></ul>
+    <h2 class="kl-naslov">Firme sa kojima sam radio</h2><div class="traka" data-traka="26" tabindex="0" role="region" aria-label="Firme sa kojima sam radio, traka se može pomerati prstom ili mišem"><ul class="kl-firme"><li><span class="kl-logo"><img src="img/klijenti/caplugs.webp" alt="Caplugs" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/yazaki.svg" alt="Yazaki Europe" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/gomex.webp" alt="Gomex" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/mad-head-games.webp" alt="Mad Head Games" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/playstudios.svg" alt="playStudios" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/patrick-burns.webp" alt="Patrick Burns Co." loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/qualiteh.webp" alt="Qualiteh" loading="lazy"></span></li><li><span class="kl-logo kl-veliki"><img src="img/klijenti/apokrifi.webp" alt="Apokrifi" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/otvori-llc.webp" alt="Otvori LLC" loading="lazy"></span></li><li><span class="kl-logo kl-tekst">Floumate</span></li><li><span class="kl-logo"><img src="img/klijenti/goluxland.webp" alt="Goluxland" loading="lazy"></span></li><li><span class="kl-logo"><img src="img/klijenti/zerina-zinger.jpg" alt="Zerina Zinger" loading="lazy"></span></li></ul></div>
   </div>
 </section>
 
@@ -232,6 +232,65 @@ b.addEventListener('click',function(){v.play();});
 v.addEventListener('play',function(){w.classList.add('igra');});
 v.addEventListener('pause',function(){w.classList.remove('igra');});
 v.addEventListener('ended',function(){w.classList.remove('igra');});});})();
+</script>
+<script>
+(function(){
+var kutije=document.querySelectorAll('[data-traka]');if(!kutije.length)return;
+var manje=window.matchMedia('(prefers-reduced-motion: reduce)');
+kutije.forEach(function(box){
+  var staza=box.firstElementChild;if(!staza)return;
+  var stavke=[].slice.call(staza.children);if(!stavke.length)return;
+  var brzina=+box.getAttribute('data-traka')||28;
+  var W=0,pos=0,zapisano=-1,poslednje=0,mirujeDo=0,drzi=false,mis=false,fokus=false,vidljivo=true,vuce=null,raf=0;
+  function ocisti(){[].slice.call(staza.querySelectorAll('.traka-klon')).forEach(function(k){k.remove();});}
+  function napravi(){
+    ocisti();W=0;
+    if(manje.matches){box.classList.remove('traka-ide');return;}
+    var prva=stavke[0].cloneNode(true);prva.classList.add('traka-klon');staza.appendChild(prva);
+    W=prva.offsetLeft-stavke[0].offsetLeft;prva.remove();
+    if(W<40)return;
+    var n=Math.ceil(box.clientWidth/W)+3;
+    for(var s=1;s<n;s++){stavke.forEach(function(e){var c=e.cloneNode(true);c.classList.add('traka-klon');c.setAttribute('aria-hidden','true');
+      [].slice.call(c.querySelectorAll('a,button,input,select,textarea,[tabindex]')).forEach(function(x){x.setAttribute('tabindex','-1');});staza.appendChild(c);});}
+    box.classList.add('traka-ide');
+    pos=W+((pos%W)+W)%W;pisi(pos);
+  }
+  function pisi(v){zapisano=v;box.scrollLeft=v;}
+  function stoji(){return drzi||mis||fokus||!vidljivo||document.hidden||performance.now()<mirujeDo;}
+  function tik(t){
+    raf=requestAnimationFrame(tik);
+    var dt=Math.min(t-poslednje,64)/1000;poslednje=t;
+    if(!W||manje.matches)return;
+    var sl=box.scrollLeft;if(Math.abs(sl-zapisano)>2){cekaj(3000);pos=sl;zapisano=sl;if(sl>=2.5*W)pisi(pos=sl-W);else if(sl<0.5*W)pisi(pos=sl+W);return;}
+    if(stoji())return;
+    pos+=brzina*dt;if(pos>=2*W)pos-=W;pisi(pos);
+  }
+  function cekaj(ms){mirujeDo=Math.max(mirujeDo,performance.now()+ms);}
+  box.addEventListener('scroll',function(){
+    if(!W)return;var sl=box.scrollLeft;
+    if(Math.abs(sl-zapisano)>2){cekaj(3000);pos=sl;}
+    if(sl>=2.5*W)pisi(pos=sl-W);else if(sl<0.5*W)pisi(pos=sl+W);
+  },{passive:true});
+  box.addEventListener('pointerenter',function(e){if(e.pointerType!=='touch')mis=true;});
+  box.addEventListener('pointerleave',function(e){if(e.pointerType!=='touch'){mis=false;cekaj(1000);}});
+  box.addEventListener('pointerdown',function(e){drzi=true;pos=box.scrollLeft;
+    if(e.pointerType==='mouse'&&e.button===0)vuce={x:e.clientX,sl:box.scrollLeft,on:false,id:e.pointerId};});
+  box.addEventListener('pointermove',function(e){if(!vuce||e.pointerId!==vuce.id)return;var dx=e.clientX-vuce.x;
+    if(!vuce.on&&Math.abs(dx)>4){vuce.on=true;box.classList.add('traka-vuce');try{box.setPointerCapture(e.pointerId);}catch(x){}}
+    if(vuce.on)box.scrollLeft=vuce.sl-dx;});
+  function pusti(){drzi=false;vuce=null;box.classList.remove('traka-vuce');cekaj(3000);pos=box.scrollLeft;}
+  box.addEventListener('pointerup',pusti);box.addEventListener('pointercancel',pusti);
+  box.addEventListener('dragstart',function(e){e.preventDefault();});
+  box.addEventListener('wheel',function(){cekaj(3000);},{passive:true});
+  box.addEventListener('focusin',function(){fokus=true;});
+  box.addEventListener('focusout',function(){fokus=false;cekaj(1000);});
+  box.addEventListener('keydown',function(){cekaj(3000);});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(z){vidljivo=z[0].isIntersecting;}).observe(box);
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(napravi,150);});
+  manje.addEventListener&&manje.addEventListener('change',napravi);
+  napravi();raf=requestAnimationFrame(tik);
+});
+})();
 </script>
 <script>
 (function(){
